@@ -1543,12 +1543,14 @@
       "contributor": "tabitha45567-lgtm",
       "issue_url": "https://github.com/Solizardking/Crust/issues/1018",
       "references": [
+        "https://github.com/Solizardking/Crust/pull/1099",
+        "https://github.com/Solizardking/Crust/pull/1099#issuecomment-8193650990",
         "https://github.com/Solizardking/Crust/issues/1018#issuecomment-8168648942"
       ],
       "reward_sol": 0.25,
       "slot_id": "IMP-08",
-      "stage": "activated_pr_pending",
-      "status": "active",
+      "stage": "accepted_awaiting_address",
+      "status": "accepted",
       "title": "Crust Pairs Bot read-only prototype"
     },
     {

@@ -2082,9 +2082,11 @@
           "slot_id": "IMP-08",
           "title": "Crust Pairs Bot read-only prototype",
           "issue": "https://github.com/Solizardking/Crust/issues/1018",
-          "status": "active",
+          "status": "accepted",
           "reward_sol": 0.25,
           "references": [
+            "https://github.com/Solizardking/Crust/pull/1099",
+            "https://github.com/Solizardking/Crust/pull/1099#issuecomment-8193650990",
             "https://github.com/Solizardking/Crust/issues/1018#issuecomment-8168648942"
           ]
         }
