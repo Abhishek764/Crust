@@ -1206,6 +1206,16 @@
             "https://github.com/Solizardking/Crust/issues/1037#issuecomment-8168388543",
             "https://github.com/Solizardking/Crust/issues/1037#issuecomment-8165735990"
           ]
+        },
+        {
+          "slot_id": "CV-EVID-02",
+          "title": "Checkpoint and recovery receipt review",
+          "issue": "https://github.com/Solizardking/Crust/issues/1113",
+          "status": "active",
+          "reward_sol": 0.25,
+          "references": [
+            "https://github.com/Solizardking/Crust/issues/1113#issuecomment-8194201608"
+          ]
         }
       ],
       "community_entries": []
