@@ -1179,12 +1179,14 @@
       "contributor": "Jarvis-184",
       "issue_url": "https://github.com/Solizardking/Crust/issues/1113",
       "references": [
+        "https://github.com/Solizardking/Crust/pull/1156",
+        "https://github.com/Solizardking/Crust/pull/1156#issuecomment-8195193851",
         "https://github.com/Solizardking/Crust/issues/1113#issuecomment-8194201608"
       ],
       "reward_sol": 0.25,
       "slot_id": "CV-EVID-02",
-      "stage": "activated_pr_pending",
-      "status": "active",
+      "stage": "accepted_awaiting_address",
+      "status": "accepted",
       "title": "Checkpoint and recovery receipt review"
     },
     {
@@ -1213,12 +1215,14 @@
       "contributor": "GalleylaCryptoCurrancy",
       "issue_url": "https://github.com/Solizardking/Crust/issues/1121",
       "references": [
+        "https://github.com/Solizardking/Crust/pull/1158",
+        "https://github.com/Solizardking/Crust/pull/1158#issuecomment-8195194241",
         "https://github.com/Solizardking/Crust/issues/1121#issuecomment-8194286056"
       ],
       "reward_sol": 0.25,
       "slot_id": "CV-GP-01",
-      "stage": "activated_pr_pending",
-      "status": "active",
+      "stage": "accepted_awaiting_address",
+      "status": "accepted",
       "title": "Receipt schema compatibility"
     },
     {
