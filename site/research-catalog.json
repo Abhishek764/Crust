@@ -1578,13 +1578,15 @@
       "title": "Evidence export format"
     },
     {
-      "contributor": null,
+      "contributor": "imansetiadi27",
       "issue_url": "https://github.com/Solizardking/Crust/issues/1133",
-      "references": [],
+      "references": [
+        "https://github.com/Solizardking/Crust/issues/1133#issuecomment-8191884868"
+      ],
       "reward_sol": 0.25,
       "slot_id": "IMP-GP-03",
-      "stage": "open_for_activation",
-      "status": "open",
+      "stage": "activated_pr_pending",
+      "status": "active",
       "title": "Localization and glossary"
     },
     {
@@ -2910,5 +2912,5 @@
       "title": "Round 2: close one core PR #2 limit (optimizer speedup, u128, or duplicate accounts)"
     }
   ],
-  "snapshot": "2026-12-29T15:16:25Z"
+  "snapshot": "2026-12-29T16:16:00Z"
 }

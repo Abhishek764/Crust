@@ -18,8 +18,8 @@ Last GitHub sync: 2026-12-26T04:45:27Z
 | Metric | Slots | Amount |
 | --- | ---: | ---: |
 | **Total pool** | 200 | **50.00 SOL** |
-| Available to earn (open, unclaimed) | 19 | 4.75 SOL |
-| Claimed / active (in progress or awaiting review) | 54 | 13.50 SOL |
+| Available to earn (open, unclaimed) | 18 | 4.50 SOL |
+| Claimed / active (in progress or awaiting review) | 55 | 13.75 SOL |
 | Accepted, awaiting payout | 127 | 31.75 SOL |
 | Paid out | 0 | 0.00 SOL |
 
@@ -210,6 +210,7 @@ Every slot pays **0.25 SOL or the USDC equivalent** on Solana mainnet-beta. 50.0
 | `IMP-08` | [#1018](https://github.com/Solizardking/Crust/issues/1018) | Crust Pairs Bot read-only prototype | [@tabitha45567-lgtm](https://github.com/tabitha45567-lgtm) | 0.25 SOL (or USDC equivalent) | 🟡 Active<br><sub>activated · PR pending</sub> | — |
 | `RC1-DX-01` | [#1054](https://github.com/Solizardking/Crust/issues/1054) | Local Studio/MCP onboarding reliability and focused UX fix | [@wondxpt](https://github.com/wondxpt) | 0.25 SOL (or USDC equivalent) | 🟡 Active<br><sub>activated · PR pending</sub> | — |
 | `PO-CONF-01` | [#1107](https://github.com/Solizardking/Crust/issues/1107) | Percolator × Crust fictional observation conformance | [@599665118](https://github.com/599665118) | 0.25 SOL (or USDC equivalent) | 🟡 Active<br><sub>activated · PR pending</sub> | — |
+| `IMP-GP-03` | [#1133](https://github.com/Solizardking/Crust/issues/1133) | Localization and glossary | [@imansetiadi27](https://github.com/imansetiadi27) | 0.25 SOL (or USDC equivalent) | 🟡 Active<br><sub>activated · PR pending</sub> | — |
 | `DOCS-ID-02` | [#992](https://github.com/Solizardking/Crust/issues/992) | Indonesian FIRST-PROGRAM translation | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
 | `IMP-09` | [#1019](https://github.com/Solizardking/Crust/issues/1019) | Independent pairs model and bot evidence review | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
 | `CV-EVID-01` | [#1108](https://github.com/Solizardking/Crust/issues/1108) | Independent validator qualification evidence review | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
@@ -228,7 +229,6 @@ Every slot pays **0.25 SOL or the USDC equivalent** on Solana mainnet-beta. 50.0
 | `PO-GP-05` | [#1130](https://github.com/Solizardking/Crust/issues/1130) | Provider documentation review crosswalk | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
 | `IMP-GP-01` | [#1131](https://github.com/Solizardking/Crust/issues/1131) | Read-only catalog usability documentation | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
 | `IMP-GP-02` | [#1132](https://github.com/Solizardking/Crust/issues/1132) | Evidence export format | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
-| `IMP-GP-03` | [#1133](https://github.com/Solizardking/Crust/issues/1133) | Localization and glossary | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
 
 ## Live GitHub activity
 
@@ -587,7 +587,7 @@ Linked PRs are pull requests that GitHub shows as cross-referenced from the issu
 - `PO-GP-05` (#1130): Owner-approved Wave A; master #1120. 0.25 SOL equivalent unpaid and not escrowed; open unassigned. One active slot per account; star/public fork and explicit individual activation required. Offline research only; no live market operation, deployment, signing or funds.
 - `IMP-GP-01` (#1131): Owner-approved Wave A; master #1120. 0.25 SOL equivalent unpaid and not escrowed; open unassigned. One active slot per account; star/public fork and explicit individual activation required. Offline research only; no live market operation, deployment, signing or funds.
 - `IMP-GP-02` (#1132): Owner-approved Wave A; master #1120. 0.25 SOL equivalent unpaid and not escrowed; open unassigned. One active slot per account; star/public fork and explicit individual activation required. Offline research only; no live market operation, deployment, signing or funds.
-- `IMP-GP-03` (#1133): Owner-approved Wave A; master #1120. 0.25 SOL equivalent unpaid and not escrowed; open unassigned. One active slot per account; star/public fork and explicit individual activation required. Offline research only; no live market operation, deployment, signing or funds.
+- `IMP-GP-03` (#1133): Owner-approved Wave A; master #1120. 0.25 SOL equivalent unpaid and not escrowed; open unassigned. One active slot per account; star/public fork and explicit individual activation required. Offline research only; no live market operation, deployment, signing or funds. Owner selected applicant after consent, zero active slots and public fork check; star self-attested. Await merged ledger before starting. No payout.
 - `crust-svm-1` (crust-svm#3): Round 2 (crust-svm) slot based on crust-svm PR #2 (merged at 227bdf9); activated for 1032311094 9:57 AM ET Dec 24. PR pending. Deadline 2027-01-06.
 - `crust-svm-2` (crust-svm#4): Accepted: Solizardking/crust-svm PR #16 (commit e8641a3) squash-merged into main (merge commit 84ed3a740a61221d23dbaee4940d7f109395cf58). Independently verified: all 5 elaborator bugs reproduced on 227bdf9 and fixed on e8641a3, lake test 126/126, 1,700/1,700 LiteSVM replay vectors, all four example .so SHA-256 hashes match 227bdf9, CrustSVM.Audit and leanchecker clean (no new axioms, no sorry). Submit address at bounty.crust.trade/claim.
 - `crust-svm-3` (crust-svm#5): Accepted: Solizardking/crust-svm PR #17 at 86c636a. Checked on 227bdf9 and on main 84ed3a7: 14/14 obligations proved with no extra axioms, ELF hash matches, 640 replay vectors with 0 mismatches. PR not merged yet. Submit address at bounty.crust.trade/claim.

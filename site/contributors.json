@@ -1,6 +1,6 @@
 {
   "schema": "crust/contributor-directory/v1",
-  "snapshot": "2026-12-29T15:16:25Z",
+  "snapshot": "2026-12-29T16:16:00Z",
   "contributors": [
     {
       "github": "0sumTX",
@@ -1150,6 +1150,16 @@
             "https://github.com/Solizardking/Crust/pull/576",
             "https://github.com/Solizardking/Crust/pull/576#issuecomment-8078302844",
             "https://github.com/Solizardking/Crust/issues/558#issuecomment-8074289642"
+          ]
+        },
+        {
+          "slot_id": "IMP-GP-03",
+          "title": "Localization and glossary",
+          "issue": "https://github.com/Solizardking/Crust/issues/1133",
+          "status": "active",
+          "reward_sol": 0.25,
+          "references": [
+            "https://github.com/Solizardking/Crust/issues/1133#issuecomment-8191884868"
           ]
         }
       ],
