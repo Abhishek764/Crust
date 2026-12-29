@@ -1,6 +1,6 @@
 {
   "schema": "crust/contributor-directory/v1",
-  "snapshot": "2026-12-29T21:10:28Z",
+  "snapshot": "2026-12-29T22:51:00Z",
   "contributors": [
     {
       "github": "0sumTX",
@@ -710,6 +710,16 @@
             "https://github.com/Solizardking/Crust/pull/1170",
             "https://github.com/Solizardking/Crust/pull/1170#issuecomment-8197074290",
             "https://github.com/Solizardking/Crust/issues/1123#issuecomment-8196214804"
+          ]
+        },
+        {
+          "slot_id": "CV-GP-05",
+          "title": "Reference version release-note crosswalk",
+          "issue": "https://github.com/Solizardking/Crust/issues/1125",
+          "status": "active",
+          "reward_sol": 0.25,
+          "references": [
+            "https://github.com/Solizardking/Crust/issues/1125#issuecomment-8202481543"
           ]
         }
       ],
@@ -2440,6 +2450,22 @@
             "https://github.com/Solizardking/Crust/pull/626",
             "https://github.com/Solizardking/Crust/issues/547#issuecomment-8189695958",
             "https://github.com/Solizardking/Crust/issues/547#issuecomment-8076024746"
+          ]
+        }
+      ],
+      "community_entries": []
+    },
+    {
+      "github": "vervalkantahsurakartasonis-hub",
+      "bounties": [
+        {
+          "slot_id": "CV-GP-04",
+          "title": "Lean proof evidence taxonomy",
+          "issue": "https://github.com/Solizardking/Crust/issues/1124",
+          "status": "active",
+          "reward_sol": 0.25,
+          "references": [
+            "https://github.com/Solizardking/Crust/issues/1124#issuecomment-8202481266"
           ]
         }
       ],
