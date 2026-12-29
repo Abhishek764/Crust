@@ -5,7 +5,7 @@
   "payout_deadline": "2026-12-30",
   "payout_channel": "https://crust.trade/claim (automated claim form; no DMs)",
   "reward_note": "Each slot pays 0.25 SOL or the USDC equivalent on Solana mainnet-beta. Payout addresses are shared privately and never posted publicly.",
-  "updated_at": "2026-12-29T16:35:20Z",
+  "updated_at": "2026-12-29T16:53:46Z",
   "synced_at": "2026-12-26T04:45:27Z",
   "issues": {
     "108": {
@@ -3723,6 +3723,18 @@
       ],
       "comments": 0,
       "updated_at": "2026-12-29T15:16:25Z",
+      "last_comment": null,
+      "linked_prs": []
+    },
+    "1146": {
+      "title": "PO-EVID-02 — HIGH PRIORITY: independent M14 cross-platform evidence qualification",
+      "url": "https://github.com/Solizardking/Crust/issues/1146",
+      "state": "open",
+      "labels": [
+        "help wanted"
+      ],
+      "comments": 0,
+      "updated_at": "2026-12-29T16:53:46Z",
       "last_comment": null,
       "linked_prs": []
     }
@@ -9100,6 +9112,31 @@
       "note": "Owner-approved Wave A; master #1120. 0.25 SOL equivalent unpaid and not escrowed; open unassigned. One active slot per account; star/public fork and explicit individual activation required. Offline research only; no live market operation, deployment, signing or funds. Owner selected applicant after consent, zero active slots and public fork check; star self-attested. Await merged ledger before starting. No payout.",
       "claim_require_star_and_fork": true,
       "activation_comment_url": "https://github.com/Solizardking/Crust/issues/1133#issuecomment-8191884868"
+    },
+    {
+      "slot_id": "PO-EVID-02",
+      "issue": 1146,
+      "issue_url": "https://github.com/Solizardking/Crust/issues/1146",
+      "round": 36,
+      "title": "HIGH PRIORITY: independent M14 cross-platform evidence qualification",
+      "scope": "Independently compare existing pinned Mac/Linux artifact and recorded runtime evidence; verify public digests and metadata, distinguish missing and failed checks, and produce a reproducible offline evidence manifest. No new market execution, live data, network probes, security tests, signing or deployment.",
+      "contributor": null,
+      "contributor_id": null,
+      "contributor_x": null,
+      "status": "open",
+      "stage": "open_for_activation",
+      "reward_sol": 0.25,
+      "reward_usdc_equivalent": true,
+      "reward_label": "0.25 SOL (or USDC equivalent)",
+      "deadline": "2027-01-06",
+      "activated_at": null,
+      "accepted_at": null,
+      "tx_signature": null,
+      "paid_at": null,
+      "paid_asset": null,
+      "paid_amount": null,
+      "note": "Extremely important owner-approved research priority; 0.25 SOL equivalent unpaid and not escrowed. Open and unassigned; one active slot per contributor, star/public fork and individual activation required. No payment, deployment or live activity.",
+      "claim_require_star_and_fork": true
     }
   ],
   "sync_source": "github:Solizardking/Crust"

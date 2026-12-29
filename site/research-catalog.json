@@ -2057,6 +2057,16 @@
     },
     {
       "contributor": null,
+      "issue_url": "https://github.com/Solizardking/Crust/issues/1146",
+      "references": [],
+      "reward_sol": 0.25,
+      "slot_id": "PO-EVID-02",
+      "stage": "open_for_activation",
+      "status": "open",
+      "title": "HIGH PRIORITY: independent M14 cross-platform evidence qualification"
+    },
+    {
+      "contributor": null,
       "issue_url": "https://github.com/Solizardking/Crust/issues/1126",
       "references": [],
       "reward_sol": 0.25,
@@ -2916,5 +2926,5 @@
       "title": "Round 2: close one core PR #2 limit (optimizer speedup, u128, or duplicate accounts)"
     }
   ],
-  "snapshot": "2026-12-29T16:35:20Z"
+  "snapshot": "2026-12-29T16:53:46Z"
 }
