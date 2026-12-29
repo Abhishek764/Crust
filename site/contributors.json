@@ -1,6 +1,6 @@
 {
   "schema": "crust/contributor-directory/v1",
-  "snapshot": "2026-12-29T19:44:32Z",
+  "snapshot": "2026-12-29T20:04:20Z",
   "contributors": [
     {
       "github": "0sumTX",
@@ -2563,9 +2563,11 @@
           "slot_id": "CV-EVID-01",
           "title": "Independent validator qualification evidence review",
           "issue": "https://github.com/Solizardking/Crust/issues/1108",
-          "status": "active",
+          "status": "accepted",
           "reward_sol": 0.25,
           "references": [
+            "https://github.com/Solizardking/Crust/pull/1174",
+            "https://github.com/Solizardking/Crust/pull/1174#issuecomment-8198255873",
             "https://github.com/Solizardking/Crust/issues/1108#issuecomment-8197001749"
           ]
         }
