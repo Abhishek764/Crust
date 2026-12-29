@@ -1100,9 +1100,11 @@
           "slot_id": "CV-GP-01",
           "title": "Receipt schema compatibility",
           "issue": "https://github.com/Solizardking/Crust/issues/1121",
-          "status": "active",
+          "status": "accepted",
           "reward_sol": 0.25,
           "references": [
+            "https://github.com/Solizardking/Crust/pull/1158",
+            "https://github.com/Solizardking/Crust/pull/1158#issuecomment-8195194241",
             "https://github.com/Solizardking/Crust/issues/1121#issuecomment-8194286056"
           ]
         }
@@ -1231,9 +1233,11 @@
           "slot_id": "CV-EVID-02",
           "title": "Checkpoint and recovery receipt review",
           "issue": "https://github.com/Solizardking/Crust/issues/1113",
-          "status": "active",
+          "status": "accepted",
           "reward_sol": 0.25,
           "references": [
+            "https://github.com/Solizardking/Crust/pull/1156",
+            "https://github.com/Solizardking/Crust/pull/1156#issuecomment-8195193851",
             "https://github.com/Solizardking/Crust/issues/1113#issuecomment-8194201608"
           ]
         }
