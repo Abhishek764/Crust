@@ -671,6 +671,16 @@
             "https://github.com/Solizardking/Crust/issues/1038#issuecomment-8168388851",
             "https://github.com/Solizardking/Crust/issues/1038#issuecomment-8164752360"
           ]
+        },
+        {
+          "slot_id": "CV-GP-02",
+          "title": "Offline evidence bundle packaging",
+          "issue": "https://github.com/Solizardking/Crust/issues/1122",
+          "status": "active",
+          "reward_sol": 0.25,
+          "references": [
+            "https://github.com/Solizardking/Crust/issues/1122#issuecomment-8194521089"
+          ]
         }
       ],
       "community_entries": []
