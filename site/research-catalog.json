@@ -1176,13 +1176,15 @@
       "title": "Independent validator qualification evidence review"
     },
     {
-      "contributor": null,
+      "contributor": "Jarvis-184",
       "issue_url": "https://github.com/Solizardking/Crust/issues/1113",
-      "references": [],
+      "references": [
+        "https://github.com/Solizardking/Crust/issues/1113#issuecomment-8194201608"
+      ],
       "reward_sol": 0.25,
       "slot_id": "CV-EVID-02",
-      "stage": "open_for_activation",
-      "status": "open",
+      "stage": "activated_pr_pending",
+      "status": "active",
       "title": "Checkpoint and recovery receipt review"
     },
     {

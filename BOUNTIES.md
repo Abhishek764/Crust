@@ -18,8 +18,8 @@ Last GitHub sync: 2026-12-26T04:45:27Z
 | Metric | Slots | Amount |
 | --- | ---: | ---: |
 | **Total pool** | 202 | **50.50 SOL** |
-| Available to earn (open, unclaimed) | 19 | 4.75 SOL |
-| Claimed / active (in progress or awaiting review) | 50 | 12.50 SOL |
+| Available to earn (open, unclaimed) | 18 | 4.50 SOL |
+| Claimed / active (in progress or awaiting review) | 51 | 12.75 SOL |
 | Accepted, awaiting payout | 133 | 33.25 SOL |
 | Paid out | 0 | 0.00 SOL |
 
@@ -210,13 +210,13 @@ Every slot pays **0.25 SOL or the USDC equivalent** on Solana mainnet-beta. 50.5
 | `CQ-04` | [#884](https://github.com/Solizardking/Crust/issues/884) | CQ race: native query pipeline optimization | [@deliremzi80](https://github.com/deliremzi80) | 0.25 SOL (or USDC equivalent) | 🟡 Active<br><sub>activated · PR pending</sub> | — |
 | `DOCS-ZH-TW-01` | [#924](https://github.com/Solizardking/Crust/issues/924) | Traditional Chinese (Taiwan) README and getting started translation | [@NextBai](https://github.com/NextBai) | 0.25 SOL | 🟡 Active<br><sub>activated · PR pending</sub> | — |
 | `PO-CONF-01` | [#1107](https://github.com/Solizardking/Crust/issues/1107) | Percolator × Crust fictional observation conformance | [@599665118](https://github.com/599665118) | 0.25 SOL (or USDC equivalent) | 🟡 Active<br><sub>activated · PR pending</sub> | — |
+| `CV-EVID-02` | [#1113](https://github.com/Solizardking/Crust/issues/1113) | Checkpoint and recovery receipt review | [@Jarvis-184](https://github.com/Jarvis-184) | 0.25 SOL (or USDC equivalent) | 🟡 Active<br><sub>activated · PR pending</sub> | — |
 | `IMP-GP-03` | [#1133](https://github.com/Solizardking/Crust/issues/1133) | Localization and glossary | [@imansetiadi27](https://github.com/imansetiadi27) | 0.25 SOL (or USDC equivalent) | 🟡 Active<br><sub>activated · PR pending</sub> | — |
 | `PO-EVID-02` | [#1146](https://github.com/Solizardking/Crust/issues/1146) | HIGH PRIORITY: independent M14 cross-platform evidence qualification | [@jefrinmsa](https://github.com/jefrinmsa) | 0.25 SOL (or USDC equivalent) | 🟡 Active<br><sub>activated · PR pending</sub> | — |
 | `DOCS-ID-02` | [#992](https://github.com/Solizardking/Crust/issues/992) | Indonesian FIRST-PROGRAM translation | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
 | `IMP-09` | [#1019](https://github.com/Solizardking/Crust/issues/1019) | Independent pairs model and bot evidence review | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
 | `CV-EVID-01` | [#1108](https://github.com/Solizardking/Crust/issues/1108) | Independent validator qualification evidence review | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
 | `CV-EVID-03` | [#1112](https://github.com/Solizardking/Crust/issues/1112) | Instruction coverage and denominator audit | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
-| `CV-EVID-02` | [#1113](https://github.com/Solizardking/Crust/issues/1113) | Checkpoint and recovery receipt review | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
 | `CV-EVID-04` | [#1114](https://github.com/Solizardking/Crust/issues/1114) | Cross-platform receipt reproducibility review | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
 | `COMP-EVID-01` | [#1118](https://github.com/Solizardking/Crust/issues/1118) | Independent compiler-pin and receipt provenance review | — (unclaimed) | 0.25 SOL | 🟢 Open<br><sub>open for activation</sub> | — |
 | `CV-GP-01` | [#1121](https://github.com/Solizardking/Crust/issues/1121) | Receipt schema compatibility | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
@@ -577,7 +577,7 @@ Linked PRs are pull requests that GitHub shows as cross-referenced from the issu
 - `PO-CONF-01` (#1107): Owner-approved 0.25 SOL equivalent, unpaid and not escrowed; one active slot per contributor, prior activation, exact source pins, DCO and AI disclosure. Offline only; no live execution, signing, deployment or funds. No assignment yet; preserve independence from implementation. Owner-directed activation; zero active slots verified, public fork confirmed, star self-attested. Wait for ledger merge before work; no payout.
 - `CV-EVID-01` (#1108): Owner-approved 0.25 SOL equivalent, unpaid and not escrowed; one active slot per contributor, prior activation, exact source pins, DCO and AI disclosure. Offline only; no live execution, signing, deployment or funds. Conditional next-track candidate @wondxpt after RC1-DX-01 formally closes; no activation.
 - `CV-EVID-03` (#1112): Owner-approved 0.25 SOL equivalent, unpaid and not escrowed; one active slot per contributor, prior activation, exact pins, DCO and AI disclosure. Documentation-only offline review. Conditional candidate @zhangtianruiwork-droid; consent and eligibility confirmation required before explicit activation. No payment.
-- `CV-EVID-02` (#1113): Owner-approved 0.25 SOL equivalent, unpaid and not escrowed; one active slot per contributor, prior activation, exact pins, DCO and AI disclosure. Documentation-only offline review. Conditional candidate @Jarvis-184; consent and eligibility confirmation required before explicit activation. No payment.
+- `CV-EVID-02` (#1113): Owner-approved 0.25 SOL equivalent, unpaid and not escrowed; one active slot per contributor, prior activation, exact pins, DCO and AI disclosure. Documentation-only offline review. Conditional candidate @Jarvis-184; consent and eligibility confirmation required before explicit activation. No payment. Owner approved earlier conditional invitation after consent, independence disclosure, zero active slot and public fork verification; star self-attested. Wait for ledger merge before starting, one active slot, no payout.
 - `CV-EVID-04` (#1114): Owner-approved 0.25 SOL equivalent, unpaid and not escrowed; one active slot per contributor, prior activation, exact pins, DCO and AI disclosure. Documentation-only offline review. Conditional candidate @Renggo897; consent and eligibility confirmation required before explicit activation. No payment.
 - `COMP-EVID-01` (#1118): Owner-approved 0.25 SOL unpaid and not escrowed. Conditional candidate @truckmanacompany-stack after STK-01 closure; consent, zero-active and star/public fork confirmation required before activation. Offline documentation only; no network execution, signing, deployment, or funds.
 - `CV-GP-01` (#1121): Owner-approved Wave A; master #1120. 0.25 SOL equivalent unpaid and not escrowed; open unassigned. One active slot per account; star/public fork and explicit individual activation required. Offline research only; no live market operation, deployment, signing or funds.
