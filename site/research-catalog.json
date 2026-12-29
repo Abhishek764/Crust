@@ -1247,12 +1247,14 @@
       "contributor": "creasylol",
       "issue_url": "https://github.com/Solizardking/Crust/issues/1123",
       "references": [
+        "https://github.com/Solizardking/Crust/pull/1170",
+        "https://github.com/Solizardking/Crust/pull/1170#issuecomment-8197074290",
         "https://github.com/Solizardking/Crust/issues/1123#issuecomment-8196214804"
       ],
       "reward_sol": 0.25,
       "slot_id": "CV-GP-03",
-      "stage": "activated_pr_pending",
-      "status": "active",
+      "stage": "accepted_awaiting_address",
+      "status": "accepted",
       "title": "Qualification dashboard accessibility"
     },
     {
