@@ -1166,13 +1166,15 @@
       "title": "Crust client research: deterministic offline journal runner and restart receipts"
     },
     {
-      "contributor": null,
+      "contributor": "wondxpt",
       "issue_url": "https://github.com/Solizardking/Crust/issues/1108",
-      "references": [],
+      "references": [
+        "https://github.com/Solizardking/Crust/issues/1108#issuecomment-8197001749"
+      ],
       "reward_sol": 0.25,
       "slot_id": "CV-EVID-01",
-      "stage": "open_for_activation",
-      "status": "open",
+      "stage": "activated_pr_pending",
+      "status": "active",
       "title": "Independent validator qualification evidence review"
     },
     {
@@ -1190,13 +1192,15 @@
       "title": "Checkpoint and recovery receipt review"
     },
     {
-      "contributor": null,
+      "contributor": "zhangtianruiwork-droid",
       "issue_url": "https://github.com/Solizardking/Crust/issues/1112",
-      "references": [],
+      "references": [
+        "https://github.com/Solizardking/Crust/issues/1112#issuecomment-8197002078"
+      ],
       "reward_sol": 0.25,
       "slot_id": "CV-EVID-03",
-      "stage": "open_for_activation",
-      "status": "open",
+      "stage": "activated_pr_pending",
+      "status": "active",
       "title": "Instruction coverage and denominator audit"
     },
     {
