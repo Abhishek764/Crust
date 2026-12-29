@@ -1229,12 +1229,14 @@
       "contributor": "creasylol",
       "issue_url": "https://github.com/Solizardking/Crust/issues/1122",
       "references": [
+        "https://github.com/Solizardking/Crust/pull/1164",
+        "https://github.com/Solizardking/Crust/pull/1164#issuecomment-8195938388",
         "https://github.com/Solizardking/Crust/issues/1122#issuecomment-8194521089"
       ],
       "reward_sol": 0.25,
       "slot_id": "CV-GP-02",
-      "stage": "activated_pr_pending",
-      "status": "active",
+      "stage": "accepted_awaiting_address",
+      "status": "accepted",
       "title": "Offline evidence bundle packaging"
     },
     {
