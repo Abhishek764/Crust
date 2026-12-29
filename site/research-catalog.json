@@ -1162,6 +1162,36 @@
       "title": "Independent validator qualification evidence review"
     },
     {
+      "contributor": null,
+      "issue_url": "https://github.com/Solizardking/Crust/issues/1113",
+      "references": [],
+      "reward_sol": 0.25,
+      "slot_id": "CV-EVID-02",
+      "stage": "open_for_activation",
+      "status": "open",
+      "title": "Checkpoint and recovery receipt review"
+    },
+    {
+      "contributor": null,
+      "issue_url": "https://github.com/Solizardking/Crust/issues/1112",
+      "references": [],
+      "reward_sol": 0.25,
+      "slot_id": "CV-EVID-03",
+      "stage": "open_for_activation",
+      "status": "open",
+      "title": "Instruction coverage and denominator audit"
+    },
+    {
+      "contributor": null,
+      "issue_url": "https://github.com/Solizardking/Crust/issues/1114",
+      "references": [],
+      "reward_sol": 0.25,
+      "slot_id": "CV-EVID-04",
+      "stage": "open_for_activation",
+      "status": "open",
+      "title": "Cross-platform receipt reproducibility review"
+    },
+    {
       "contributor": "Arch1ve",
       "issue_url": "https://github.com/Solizardking/Crust/issues/811",
       "references": [
@@ -2748,5 +2778,5 @@
       "title": "Round 2: close one core PR #2 limit (optimizer speedup, u128, or duplicate accounts)"
     }
   ],
-  "snapshot": "2026-12-29T14:18:38Z"
+  "snapshot": "2026-12-29T14:38:45Z"
 }

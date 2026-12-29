@@ -17,13 +17,13 @@ Last GitHub sync: 2026-12-26T04:45:27Z
 
 | Metric | Slots | Amount |
 | --- | ---: | ---: |
-| **Total pool** | 184 | **46.00 SOL** |
-| Available to earn (open, unclaimed) | 3 | 0.75 SOL |
+| **Total pool** | 187 | **46.75 SOL** |
+| Available to earn (open, unclaimed) | 6 | 1.50 SOL |
 | Claimed / active (in progress or awaiting review) | 55 | 13.75 SOL |
 | Accepted, awaiting payout | 126 | 31.50 SOL |
 | Paid out | 0 | 0.00 SOL |
 
-Every slot pays **0.25 SOL or the USDC equivalent** on Solana mainnet-beta. 46.00 SOL is still committed and unpaid.
+Every slot pays **0.25 SOL or the USDC equivalent** on Solana mainnet-beta. 46.75 SOL is still committed and unpaid.
 
 ## Slots
 
@@ -213,6 +213,9 @@ Every slot pays **0.25 SOL or the USDC equivalent** on Solana mainnet-beta. 46.0
 | `DOCS-ID-02` | [#992](https://github.com/Solizardking/Crust/issues/992) | Indonesian FIRST-PROGRAM translation | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
 | `IMP-09` | [#1019](https://github.com/Solizardking/Crust/issues/1019) | Independent pairs model and bot evidence review | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
 | `CV-EVID-01` | [#1108](https://github.com/Solizardking/Crust/issues/1108) | Independent validator qualification evidence review | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
+| `CV-EVID-03` | [#1112](https://github.com/Solizardking/Crust/issues/1112) | Instruction coverage and denominator audit | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
+| `CV-EVID-02` | [#1113](https://github.com/Solizardking/Crust/issues/1113) | Checkpoint and recovery receipt review | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
+| `CV-EVID-04` | [#1114](https://github.com/Solizardking/Crust/issues/1114) | Cross-platform receipt reproducibility review | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
 
 ## Live GitHub activity
 
@@ -351,6 +354,9 @@ Every slot pays **0.25 SOL or the USDC equivalent** on Solana mainnet-beta. 46.0
 | [#1054 Local Studio/MCP onboarding reliability and focused UX fix](https://github.com/Solizardking/Crust/issues/1054) | open | 0 | — | — |
 | [#1107 [Bounty] PO-CONF-01: Percolator × Crust fictional observation conformance (0.25 SOL)](https://github.com/Solizardking/Crust/issues/1107) | open | 0 | — | — |
 | [#1108 [Bounty] CV-EVID-01: Independent validator qualification evidence review (0.25 SOL)](https://github.com/Solizardking/Crust/issues/1108) | open | 0 | — | — |
+| [#1112 [Bounty] CV-EVID-03: Instruction coverage and denominator audit (0.25 SOL)](https://github.com/Solizardking/Crust/issues/1112) | open | 0 | — | — |
+| [#1113 [Bounty] CV-EVID-02: Checkpoint and recovery receipt review (0.25 SOL)](https://github.com/Solizardking/Crust/issues/1113) | open | 0 | — | — |
+| [#1114 [Bounty] CV-EVID-04: Cross-platform receipt reproducibility review (0.25 SOL)](https://github.com/Solizardking/Crust/issues/1114) | open | 0 | — | — |
 | [crust-svm#3 [Bounty][Round 2] Cross-platform reproduction & leanchecker audit (0.25 SOL)](https://github.com/Solizardking/crust-svm/issues/3) | open | 17 | [@BobAshfordWorks](https://github.com/Solizardking/crust-svm/issues/3#issuecomment-8074342221) · 2026-12-25T19:15:14Z | [#9](https://github.com/Solizardking/crust-svm/pull/9) (open, @kevkaseeker-source), [#11](https://github.com/Solizardking/crust-svm/pull/11) (open, @boopy253), [#15](https://github.com/Solizardking/crust-svm/pull/15) (open, @1032311094) |
 | [crust-svm#4 [Bounty][Round 2] TCB audit of CrustSVM/Core.lean & CrustSVM/Frontend/Elab.lean (0.25 SOL)](https://github.com/Solizardking/crust-svm/issues/4) | closed | 12 | [@Solizardking](https://github.com/Solizardking/crust-svm/issues/4#issuecomment-8039517311) · 2026-12-24T16:29:42Z | [#10](https://github.com/Solizardking/crust-svm/pull/10) (open, @kevkaseeker-source), [#14](https://github.com/Solizardking/crust-svm/pull/14) (closed, @devtino2605), [#16](https://github.com/Solizardking/crust-svm/pull/16) (merged, @devtino2605) |
 | [crust-svm#5 [Bounty][Round 2] New real-world .crust program with proved ensures & LiteSVM replay (0.25 SOL)](https://github.com/Solizardking/crust-svm/issues/5) | open | 14 | [@TANGJIE-0212](https://github.com/Solizardking/crust-svm/issues/5#issuecomment-8060317519) · 2026-12-25T07:56:08Z | [#12](https://github.com/Solizardking/crust-svm/pull/12) (open, @boopy253), [#17](https://github.com/Solizardking/crust-svm/pull/17) (merged, @TANGJIE-0212) |
@@ -540,6 +546,9 @@ Linked PRs are pull requests that GitHub shows as cross-referenced from the issu
 - `RC1-DX-01` (#1054): Owner-approved 0.25 SOL equivalent unpaid, not escrowed. Suggested contributor wondxpt; await explicit consent, zero-active check and star/fork confirmation before activation. Local fictional scope only, DCO and AI disclosure. No live actions or claim opening. Owner-approved sole activation after explicit consent, zero-active ledger check and public fork confirmation; star self-attested. Wait for ledger merge before work. Original reward and deadline unchanged; no payout.
 - `PO-CONF-01` (#1107): Owner-approved 0.25 SOL equivalent, unpaid and not escrowed; one active slot per contributor, prior activation, exact source pins, DCO and AI disclosure. Offline only; no live execution, signing, deployment or funds. No assignment yet; preserve independence from implementation. Owner-directed activation; zero active slots verified, public fork confirmed, star self-attested. Wait for ledger merge before work; no payout.
 - `CV-EVID-01` (#1108): Owner-approved 0.25 SOL equivalent, unpaid and not escrowed; one active slot per contributor, prior activation, exact source pins, DCO and AI disclosure. Offline only; no live execution, signing, deployment or funds. Conditional next-track candidate @wondxpt after RC1-DX-01 formally closes; no activation.
+- `CV-EVID-03` (#1112): Owner-approved 0.25 SOL equivalent, unpaid and not escrowed; one active slot per contributor, prior activation, exact pins, DCO and AI disclosure. Documentation-only offline review. Conditional candidate @zhangtianruiwork-droid; consent and eligibility confirmation required before explicit activation. No payment.
+- `CV-EVID-02` (#1113): Owner-approved 0.25 SOL equivalent, unpaid and not escrowed; one active slot per contributor, prior activation, exact pins, DCO and AI disclosure. Documentation-only offline review. Conditional candidate @Jarvis-184; consent and eligibility confirmation required before explicit activation. No payment.
+- `CV-EVID-04` (#1114): Owner-approved 0.25 SOL equivalent, unpaid and not escrowed; one active slot per contributor, prior activation, exact pins, DCO and AI disclosure. Documentation-only offline review. Conditional candidate @Renggo897; consent and eligibility confirmation required before explicit activation. No payment.
 - `crust-svm-1` (crust-svm#3): Round 2 (crust-svm) slot based on crust-svm PR #2 (merged at 227bdf9); activated for 1032311094 9:57 AM ET Dec 24. PR pending. Deadline 2027-01-06.
 - `crust-svm-2` (crust-svm#4): Accepted: Solizardking/crust-svm PR #16 (commit e8641a3) squash-merged into main (merge commit 84ed3a740a61221d23dbaee4940d7f109395cf58). Independently verified: all 5 elaborator bugs reproduced on 227bdf9 and fixed on e8641a3, lake test 126/126, 1,700/1,700 LiteSVM replay vectors, all four example .so SHA-256 hashes match 227bdf9, CrustSVM.Audit and leanchecker clean (no new axioms, no sorry). Submit address at bounty.crust.trade/claim.
 - `crust-svm-3` (crust-svm#5): Accepted: Solizardking/crust-svm PR #17 at 86c636a. Checked on 227bdf9 and on main 84ed3a7: 14/14 obligations proved with no extra axioms, ELF hash matches, 640 replay vectors with 0 mismatches. PR not merged yet. Submit address at bounty.crust.trade/claim.
