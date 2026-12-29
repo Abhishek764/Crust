@@ -5,7 +5,7 @@
   "payout_deadline": "2026-12-30",
   "payout_channel": "https://crust.trade/claim (automated claim form; no DMs)",
   "reward_note": "Each slot pays 0.25 SOL or the USDC equivalent on Solana mainnet-beta. Payout addresses are shared privately and never posted publicly.",
-  "updated_at": "2026-12-29T16:53:46Z",
+  "updated_at": "2026-12-29T19:44:32Z",
   "synced_at": "2026-12-26T04:45:27Z",
   "issues": {
     "108": {
@@ -9034,21 +9034,23 @@
       "contributor": "Sir1usZ",
       "contributor_id": 295571655,
       "contributor_x": null,
-      "status": "active",
-      "stage": "activated_pr_pending",
+      "status": "accepted",
+      "stage": "accepted_awaiting_address",
       "reward_sol": 0.25,
       "reward_usdc_equivalent": true,
       "reward_label": "0.25 SOL (or USDC equivalent)",
       "deadline": "2027-01-06",
       "activated_at": "2026-12-29T17:55:45Z",
-      "accepted_at": null,
+      "accepted_at": "2026-12-29T19:44:32Z",
       "tx_signature": null,
       "paid_at": null,
       "paid_asset": null,
       "paid_amount": null,
-      "note": "Owner-approved Wave A; master #1120. 0.25 SOL equivalent unpaid and not escrowed; open unassigned. One active slot per account; star/public fork and explicit individual activation required. Offline research only; no live market operation, deployment, signing or funds. Explicit owner selection after BUILD-10 closure, consent and sole preference, zero active and public fork verification; star self-attested. Wait for ledger merge before starting. Original reward and deadline unchanged, unpaid.",
+      "note": "Owner-approved Wave A; master #1120. 0.25 SOL equivalent unpaid and not escrowed; open unassigned. One active slot per account; star/public fork and explicit individual activation required. Offline research only; no live market operation, deployment, signing or funds. Explicit owner selection after BUILD-10 closure, consent and sole preference, zero active and public fork verification; star self-attested. Wait for ledger merge before starting. Original reward and deadline unchanged, unpaid. Owner-approved scoped offline presentation acceptance at 1a85e4188f6ec849fd3e4f57a77b3d86aa89346f; independent 13 Git blobs, 10 manifest entries, six fictional cards and 34 contrast ratios matched. Tests/rebuild author-reported, manual AT not run, hosted CI unresolved. No oracle authentication, runtime or live market qualification. Original terms unchanged; unpaid.",
       "claim_require_star_and_fork": true,
-      "activation_comment_url": "https://github.com/Solizardking/Crust/issues/1129#issuecomment-8194768600"
+      "activation_comment_url": "https://github.com/Solizardking/Crust/issues/1129#issuecomment-8194768600",
+      "pr_url": "https://github.com/Solizardking/Crust/pull/1168",
+      "acceptance_comment_url": "https://github.com/Solizardking/Crust/pull/1168#issuecomment-8197722463"
     },
     {
       "slot_id": "PO-GP-05",
