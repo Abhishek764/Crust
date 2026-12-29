@@ -5,7 +5,7 @@
   "payout_deadline": "2026-12-30",
   "payout_channel": "https://crust.trade/claim (automated claim form; no DMs)",
   "reward_note": "Each slot pays 0.25 SOL or the USDC equivalent on Solana mainnet-beta. Payout addresses are shared privately and never posted publicly.",
-  "updated_at": "2026-12-29T14:38:45Z",
+  "updated_at": "2026-12-29T15:01:06Z",
   "synced_at": "2026-12-26T04:45:27Z",
   "issues": {
     "108": {
@@ -2146,12 +2146,12 @@
       "url": "https://github.com/Solizardking/Crust/issues/547",
       "state": "open",
       "labels": [],
-      "comments": 13,
-      "updated_at": "2026-12-25T22:46:18Z",
+      "comments": 14,
+      "updated_at": "2026-12-29T15:01:06Z",
       "last_comment": {
         "author": "Solizardking",
-        "created_at": "2026-12-25T22:46:18Z",
-        "url": "https://github.com/Solizardking/Crust/issues/547#issuecomment-8078267263"
+        "created_at": "2026-12-29T15:01:06Z",
+        "url": "https://github.com/Solizardking/Crust/issues/547#issuecomment-8189695958"
       },
       "linked_prs": [
         {
@@ -5751,21 +5751,23 @@
       "contributor": "truckmanacompany-stack",
       "contributor_id": 373498859,
       "contributor_x": null,
-      "status": "active",
-      "stage": "activation_requested",
+      "status": "accepted",
+      "stage": "accepted_awaiting_address",
       "reward_sol": 0.25,
       "reward_usdc_equivalent": false,
       "reward_label": "0.25 SOL",
       "deadline": "2027-01-06",
       "activated_at": "2026-12-25T20:45:47Z",
-      "accepted_at": null,
+      "accepted_at": "2026-12-29T15:01:06Z",
       "tx_signature": null,
       "paid_at": null,
       "paid_asset": null,
       "paid_amount": null,
-      "note": "Owner-approved 0.25 SOL commitment, not escrowed or paid. One active assignment per GitHub account. Wait for activation. Offline synthetic research only; no live funds, deployment, signing or offensive work.",
+      "note": "Owner-approved 0.25 SOL commitment, not escrowed or paid. One active assignment per GitHub account. Wait for activation. Offline synthetic research only; no live funds, deployment, signing or offensive work. Owner accepted the scoped offline research deliverable; independent 12/12 ordinary cases and exact ELF/IDL/checksums matched. Hosted CI action_required; not a production qualification, PR merge or payment. Original deadline and claim terms preserved.",
       "claim_require_star_and_fork": false,
-      "activation_comment_url": "https://github.com/Solizardking/Crust/issues/547#issuecomment-8076024746"
+      "activation_comment_url": "https://github.com/Solizardking/Crust/issues/547#issuecomment-8076024746",
+      "pr_url": "https://github.com/Solizardking/Crust/pull/626",
+      "acceptance_comment_url": "https://github.com/Solizardking/Crust/issues/547#issuecomment-8189695958"
     },
     {
       "slot_id": "STK-02",

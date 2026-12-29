@@ -2261,12 +2261,14 @@
       "contributor": "truckmanacompany-stack",
       "issue_url": "https://github.com/Solizardking/Crust/issues/547",
       "references": [
+        "https://github.com/Solizardking/Crust/pull/626",
+        "https://github.com/Solizardking/Crust/issues/547#issuecomment-8189695958",
         "https://github.com/Solizardking/Crust/issues/547#issuecomment-8076024746"
       ],
       "reward_sol": 0.25,
       "slot_id": "STK-01",
-      "stage": "activation_requested",
-      "status": "active",
+      "stage": "accepted_awaiting_address",
+      "status": "accepted",
       "title": "Independent replay of the synthetic Crust stake model"
     },
     {
@@ -2778,5 +2780,5 @@
       "title": "Round 2: close one core PR #2 limit (optimizer speedup, u128, or duplicate accounts)"
     }
   ],
-  "snapshot": "2026-12-29T14:38:45Z"
+  "snapshot": "2026-12-29T15:01:06Z"
 }
