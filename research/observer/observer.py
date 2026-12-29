@@ -36,6 +36,7 @@ RECENT = 2 * MAX_AGE    # blocks whose signatures are kept to notice a repeated 
 KEEP = 500_000          # block rows kept, about 33 hours at devnet's current speed
 BEHIND = 5_000          # further behind than this, about 20 minutes, it continues at the tip and counts a gap
 PUBLIC = "https://api.devnet.solana.com"
+TATUM_DEVNET_RPC = "https://solana-devnet.gateway.tatum.io"
 RATE = 4                # most getBlock requests per second. A refusal lowers the rate for a while
 QUIET = 15              # seconds without a new block before the page says that it waits
 STALE = 120             # seconds without a new block before the status is unhealthy
@@ -69,11 +70,22 @@ def unbase58(text):
     return raw
 
 
+class NoRedirect(urllib.request.HTTPRedirectHandler):
+    """Do not forward provider credentials to redirected endpoints."""
+
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        return None
+
+
 class Rpc:
     """The few read methods the observer needs, at a limited rate."""
 
-    def __init__(self, url, rate=RATE):
+    def __init__(self, url, rate=RATE, tatum_key=None):
         where = urllib.parse.urlsplit(url)
+        if tatum_key and url != TATUM_DEVNET_RPC:
+            raise Refused("Tatum credential requires the official devnet endpoint")
+        self.tatum_key = tatum_key
+        self.opener = urllib.request.build_opener(NoRedirect()) if tatum_key else None
         self.local = where.hostname in ("127.0.0.1", "localhost", "::1")
         if where.scheme != "https" and not self.local:
             raise Refused("the RPC address must use https")
@@ -98,14 +110,18 @@ class Rpc:
         for attempt in range(6):
             self._wait(method)
             try:
-                request = urllib.request.Request(self.url, body, {"Content-Type": "application/json", "User-Agent": "crust-observer"})
-                with urllib.request.urlopen(request, timeout=20) as reply:
+                headers = {"Content-Type": "application/json", "User-Agent": "crust-observer"}
+                if self.tatum_key:
+                    headers["x-api-key"] = self.tatum_key
+                request = urllib.request.Request(self.url, body, headers)
+                open_request = self.opener.open if self.opener else urllib.request.urlopen
+                with open_request(request, timeout=20) as reply:
                     answer = json.load(reply)
                 if "error" not in answer:
                     with self.lock:
                         self.rate = min(self.rate * 1.0005, self.most)
                     return answer["result"]
-                problem, wait = f"{method}: {answer['error']}", 1
+                problem, wait = (f"{method}: provider RPC error" if self.tatum_key else f"{method}: {answer['error']}"), 1
             except urllib.error.HTTPError as e:
                 after = e.headers.get("Retry-After", "")
                 problem, wait = f"{method}: HTTP {e.code}", min(int(after), 60) if after.isdigit() else 2 ** attempt
@@ -451,7 +467,9 @@ def main():
     parser.add_argument("--seconds", type=float, help="stop after this time")
     args = parser.parse_args()
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(message)s")
-    startup = StartupStatus(Rpc(os.environ.get("OBSERVER_RPC_URL", PUBLIC), args.rate))
+    provider_key = os.environ.get("OBSERVER_TATUM_API_KEY")
+    url = TATUM_DEVNET_RPC if provider_key else os.environ.get("OBSERVER_RPC_URL", PUBLIC)
+    startup = StartupStatus(Rpc(url, args.rate, tatum_key=provider_key))
     server = serve(startup, args.bind, args.port)
     for name in (signal.SIGTERM, signal.SIGINT):
         signal.signal(name, lambda *_: startup.stop.set())
