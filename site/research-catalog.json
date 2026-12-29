@@ -1192,6 +1192,56 @@
       "title": "Cross-platform receipt reproducibility review"
     },
     {
+      "contributor": null,
+      "issue_url": "https://github.com/Solizardking/Crust/issues/1121",
+      "references": [],
+      "reward_sol": 0.25,
+      "slot_id": "CV-GP-01",
+      "stage": "open_for_activation",
+      "status": "open",
+      "title": "Receipt schema compatibility"
+    },
+    {
+      "contributor": null,
+      "issue_url": "https://github.com/Solizardking/Crust/issues/1122",
+      "references": [],
+      "reward_sol": 0.25,
+      "slot_id": "CV-GP-02",
+      "stage": "open_for_activation",
+      "status": "open",
+      "title": "Offline evidence bundle packaging"
+    },
+    {
+      "contributor": null,
+      "issue_url": "https://github.com/Solizardking/Crust/issues/1123",
+      "references": [],
+      "reward_sol": 0.25,
+      "slot_id": "CV-GP-03",
+      "stage": "open_for_activation",
+      "status": "open",
+      "title": "Qualification dashboard accessibility"
+    },
+    {
+      "contributor": null,
+      "issue_url": "https://github.com/Solizardking/Crust/issues/1124",
+      "references": [],
+      "reward_sol": 0.25,
+      "slot_id": "CV-GP-04",
+      "stage": "open_for_activation",
+      "status": "open",
+      "title": "Lean proof evidence taxonomy"
+    },
+    {
+      "contributor": null,
+      "issue_url": "https://github.com/Solizardking/Crust/issues/1125",
+      "references": [],
+      "reward_sol": 0.25,
+      "slot_id": "CV-GP-05",
+      "stage": "open_for_activation",
+      "status": "open",
+      "title": "Reference version release-note crosswalk"
+    },
+    {
       "contributor": "Arch1ve",
       "issue_url": "https://github.com/Solizardking/Crust/issues/811",
       "references": [
@@ -1506,6 +1556,36 @@
       "stage": "open_for_activation",
       "status": "open",
       "title": "Independent pairs model and bot evidence review"
+    },
+    {
+      "contributor": null,
+      "issue_url": "https://github.com/Solizardking/Crust/issues/1131",
+      "references": [],
+      "reward_sol": 0.25,
+      "slot_id": "IMP-GP-01",
+      "stage": "open_for_activation",
+      "status": "open",
+      "title": "Read-only catalog usability documentation"
+    },
+    {
+      "contributor": null,
+      "issue_url": "https://github.com/Solizardking/Crust/issues/1132",
+      "references": [],
+      "reward_sol": 0.25,
+      "slot_id": "IMP-GP-02",
+      "stage": "open_for_activation",
+      "status": "open",
+      "title": "Evidence export format"
+    },
+    {
+      "contributor": null,
+      "issue_url": "https://github.com/Solizardking/Crust/issues/1133",
+      "references": [],
+      "reward_sol": 0.25,
+      "slot_id": "IMP-GP-03",
+      "stage": "open_for_activation",
+      "status": "open",
+      "title": "Localization and glossary"
     },
     {
       "contributor": "Ashlad77",
@@ -1968,6 +2048,56 @@
       "stage": "activated_pr_pending",
       "status": "active",
       "title": "Percolator × Crust fictional observation conformance"
+    },
+    {
+      "contributor": null,
+      "issue_url": "https://github.com/Solizardking/Crust/issues/1126",
+      "references": [],
+      "reward_sol": 0.25,
+      "slot_id": "PO-GP-01",
+      "stage": "open_for_activation",
+      "status": "open",
+      "title": "Issuer catalog evidence normalization"
+    },
+    {
+      "contributor": null,
+      "issue_url": "https://github.com/Solizardking/Crust/issues/1127",
+      "references": [],
+      "reward_sol": 0.25,
+      "slot_id": "PO-GP-02",
+      "stage": "open_for_activation",
+      "status": "open",
+      "title": "Market session and asset classification glossary"
+    },
+    {
+      "contributor": null,
+      "issue_url": "https://github.com/Solizardking/Crust/issues/1128",
+      "references": [],
+      "reward_sol": 0.25,
+      "slot_id": "PO-GP-03",
+      "stage": "open_for_activation",
+      "status": "open",
+      "title": "Catalog snapshot provenance manifest"
+    },
+    {
+      "contributor": null,
+      "issue_url": "https://github.com/Solizardking/Crust/issues/1129",
+      "references": [],
+      "reward_sol": 0.25,
+      "slot_id": "PO-GP-04",
+      "stage": "open_for_activation",
+      "status": "open",
+      "title": "Observation evidence presentation"
+    },
+    {
+      "contributor": null,
+      "issue_url": "https://github.com/Solizardking/Crust/issues/1130",
+      "references": [],
+      "reward_sol": 0.25,
+      "slot_id": "PO-GP-05",
+      "stage": "open_for_activation",
+      "status": "open",
+      "title": "Provider documentation review crosswalk"
     },
     {
       "contributor": "rjrajput-web3",
@@ -2780,5 +2910,5 @@
       "title": "Round 2: close one core PR #2 limit (optimizer speedup, u128, or duplicate accounts)"
     }
   ],
-  "snapshot": "2026-12-29T15:01:06Z"
+  "snapshot": "2026-12-29T15:16:25Z"
 }

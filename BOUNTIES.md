@@ -17,13 +17,13 @@ Last GitHub sync: 2026-12-26T04:45:27Z
 
 | Metric | Slots | Amount |
 | --- | ---: | ---: |
-| **Total pool** | 187 | **46.75 SOL** |
-| Available to earn (open, unclaimed) | 6 | 1.50 SOL |
+| **Total pool** | 200 | **50.00 SOL** |
+| Available to earn (open, unclaimed) | 19 | 4.75 SOL |
 | Claimed / active (in progress or awaiting review) | 54 | 13.50 SOL |
 | Accepted, awaiting payout | 127 | 31.75 SOL |
 | Paid out | 0 | 0.00 SOL |
 
-Every slot pays **0.25 SOL or the USDC equivalent** on Solana mainnet-beta. 46.75 SOL is still committed and unpaid.
+Every slot pays **0.25 SOL or the USDC equivalent** on Solana mainnet-beta. 50.00 SOL is still committed and unpaid.
 
 ## Slots
 
@@ -216,6 +216,19 @@ Every slot pays **0.25 SOL or the USDC equivalent** on Solana mainnet-beta. 46.7
 | `CV-EVID-03` | [#1112](https://github.com/Solizardking/Crust/issues/1112) | Instruction coverage and denominator audit | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
 | `CV-EVID-02` | [#1113](https://github.com/Solizardking/Crust/issues/1113) | Checkpoint and recovery receipt review | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
 | `CV-EVID-04` | [#1114](https://github.com/Solizardking/Crust/issues/1114) | Cross-platform receipt reproducibility review | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
+| `CV-GP-01` | [#1121](https://github.com/Solizardking/Crust/issues/1121) | Receipt schema compatibility | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
+| `CV-GP-02` | [#1122](https://github.com/Solizardking/Crust/issues/1122) | Offline evidence bundle packaging | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
+| `CV-GP-03` | [#1123](https://github.com/Solizardking/Crust/issues/1123) | Qualification dashboard accessibility | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
+| `CV-GP-04` | [#1124](https://github.com/Solizardking/Crust/issues/1124) | Lean proof evidence taxonomy | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
+| `CV-GP-05` | [#1125](https://github.com/Solizardking/Crust/issues/1125) | Reference version release-note crosswalk | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
+| `PO-GP-01` | [#1126](https://github.com/Solizardking/Crust/issues/1126) | Issuer catalog evidence normalization | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
+| `PO-GP-02` | [#1127](https://github.com/Solizardking/Crust/issues/1127) | Market session and asset classification glossary | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
+| `PO-GP-03` | [#1128](https://github.com/Solizardking/Crust/issues/1128) | Catalog snapshot provenance manifest | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
+| `PO-GP-04` | [#1129](https://github.com/Solizardking/Crust/issues/1129) | Observation evidence presentation | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
+| `PO-GP-05` | [#1130](https://github.com/Solizardking/Crust/issues/1130) | Provider documentation review crosswalk | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
+| `IMP-GP-01` | [#1131](https://github.com/Solizardking/Crust/issues/1131) | Read-only catalog usability documentation | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
+| `IMP-GP-02` | [#1132](https://github.com/Solizardking/Crust/issues/1132) | Evidence export format | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
+| `IMP-GP-03` | [#1133](https://github.com/Solizardking/Crust/issues/1133) | Localization and glossary | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
 
 ## Live GitHub activity
 
@@ -357,6 +370,19 @@ Every slot pays **0.25 SOL or the USDC equivalent** on Solana mainnet-beta. 46.7
 | [#1112 [Bounty] CV-EVID-03: Instruction coverage and denominator audit (0.25 SOL)](https://github.com/Solizardking/Crust/issues/1112) | open | 0 | — | — |
 | [#1113 [Bounty] CV-EVID-02: Checkpoint and recovery receipt review (0.25 SOL)](https://github.com/Solizardking/Crust/issues/1113) | open | 0 | — | — |
 | [#1114 [Bounty] CV-EVID-04: Cross-platform receipt reproducibility review (0.25 SOL)](https://github.com/Solizardking/Crust/issues/1114) | open | 0 | — | — |
+| [#1121 [Bounty] CV-GP-01: Receipt schema compatibility (0.25 SOL equivalent)](https://github.com/Solizardking/Crust/issues/1121) | open | 0 | — | — |
+| [#1122 [Bounty] CV-GP-02: Offline evidence bundle packaging (0.25 SOL equivalent)](https://github.com/Solizardking/Crust/issues/1122) | open | 0 | — | — |
+| [#1123 [Bounty] CV-GP-03: Qualification dashboard accessibility (0.25 SOL equivalent)](https://github.com/Solizardking/Crust/issues/1123) | open | 0 | — | — |
+| [#1124 [Bounty] CV-GP-04: Lean proof evidence taxonomy (0.25 SOL equivalent)](https://github.com/Solizardking/Crust/issues/1124) | open | 0 | — | — |
+| [#1125 [Bounty] CV-GP-05: Reference version release-note crosswalk (0.25 SOL equivalent)](https://github.com/Solizardking/Crust/issues/1125) | open | 0 | — | — |
+| [#1126 [Bounty] PO-GP-01: Issuer catalog evidence normalization (0.25 SOL equivalent)](https://github.com/Solizardking/Crust/issues/1126) | open | 0 | — | — |
+| [#1127 [Bounty] PO-GP-02: Market session and asset classification glossary (0.25 SOL equivalent)](https://github.com/Solizardking/Crust/issues/1127) | open | 0 | — | — |
+| [#1128 [Bounty] PO-GP-03: Catalog snapshot provenance manifest (0.25 SOL equivalent)](https://github.com/Solizardking/Crust/issues/1128) | open | 0 | — | — |
+| [#1129 [Bounty] PO-GP-04: Observation evidence presentation (0.25 SOL equivalent)](https://github.com/Solizardking/Crust/issues/1129) | open | 0 | — | — |
+| [#1130 [Bounty] PO-GP-05: Provider documentation review crosswalk (0.25 SOL equivalent)](https://github.com/Solizardking/Crust/issues/1130) | open | 0 | — | — |
+| [#1131 [Bounty] IMP-GP-01: Read-only catalog usability documentation (0.25 SOL equivalent)](https://github.com/Solizardking/Crust/issues/1131) | open | 0 | — | — |
+| [#1132 [Bounty] IMP-GP-02: Evidence export format (0.25 SOL equivalent)](https://github.com/Solizardking/Crust/issues/1132) | open | 0 | — | — |
+| [#1133 [Bounty] IMP-GP-03: Localization and glossary (0.25 SOL equivalent)](https://github.com/Solizardking/Crust/issues/1133) | open | 0 | — | — |
 | [crust-svm#3 [Bounty][Round 2] Cross-platform reproduction & leanchecker audit (0.25 SOL)](https://github.com/Solizardking/crust-svm/issues/3) | open | 17 | [@BobAshfordWorks](https://github.com/Solizardking/crust-svm/issues/3#issuecomment-8074342221) · 2026-12-25T19:15:14Z | [#9](https://github.com/Solizardking/crust-svm/pull/9) (open, @kevkaseeker-source), [#11](https://github.com/Solizardking/crust-svm/pull/11) (open, @boopy253), [#15](https://github.com/Solizardking/crust-svm/pull/15) (open, @1032311094) |
 | [crust-svm#4 [Bounty][Round 2] TCB audit of CrustSVM/Core.lean & CrustSVM/Frontend/Elab.lean (0.25 SOL)](https://github.com/Solizardking/crust-svm/issues/4) | closed | 12 | [@Solizardking](https://github.com/Solizardking/crust-svm/issues/4#issuecomment-8039517311) · 2026-12-24T16:29:42Z | [#10](https://github.com/Solizardking/crust-svm/pull/10) (open, @kevkaseeker-source), [#14](https://github.com/Solizardking/crust-svm/pull/14) (closed, @devtino2605), [#16](https://github.com/Solizardking/crust-svm/pull/16) (merged, @devtino2605) |
 | [crust-svm#5 [Bounty][Round 2] New real-world .crust program with proved ensures & LiteSVM replay (0.25 SOL)](https://github.com/Solizardking/crust-svm/issues/5) | open | 14 | [@TANGJIE-0212](https://github.com/Solizardking/crust-svm/issues/5#issuecomment-8060317519) · 2026-12-25T07:56:08Z | [#12](https://github.com/Solizardking/crust-svm/pull/12) (open, @boopy253), [#17](https://github.com/Solizardking/crust-svm/pull/17) (merged, @TANGJIE-0212) |
@@ -549,6 +575,19 @@ Linked PRs are pull requests that GitHub shows as cross-referenced from the issu
 - `CV-EVID-03` (#1112): Owner-approved 0.25 SOL equivalent, unpaid and not escrowed; one active slot per contributor, prior activation, exact pins, DCO and AI disclosure. Documentation-only offline review. Conditional candidate @zhangtianruiwork-droid; consent and eligibility confirmation required before explicit activation. No payment.
 - `CV-EVID-02` (#1113): Owner-approved 0.25 SOL equivalent, unpaid and not escrowed; one active slot per contributor, prior activation, exact pins, DCO and AI disclosure. Documentation-only offline review. Conditional candidate @Jarvis-184; consent and eligibility confirmation required before explicit activation. No payment.
 - `CV-EVID-04` (#1114): Owner-approved 0.25 SOL equivalent, unpaid and not escrowed; one active slot per contributor, prior activation, exact pins, DCO and AI disclosure. Documentation-only offline review. Conditional candidate @Renggo897; consent and eligibility confirmation required before explicit activation. No payment.
+- `CV-GP-01` (#1121): Owner-approved Wave A; master #1120. 0.25 SOL equivalent unpaid and not escrowed; open unassigned. One active slot per account; star/public fork and explicit individual activation required. Offline research only; no live market operation, deployment, signing or funds.
+- `CV-GP-02` (#1122): Owner-approved Wave A; master #1120. 0.25 SOL equivalent unpaid and not escrowed; open unassigned. One active slot per account; star/public fork and explicit individual activation required. Offline research only; no live market operation, deployment, signing or funds.
+- `CV-GP-03` (#1123): Owner-approved Wave A; master #1120. 0.25 SOL equivalent unpaid and not escrowed; open unassigned. One active slot per account; star/public fork and explicit individual activation required. Offline research only; no live market operation, deployment, signing or funds.
+- `CV-GP-04` (#1124): Owner-approved Wave A; master #1120. 0.25 SOL equivalent unpaid and not escrowed; open unassigned. One active slot per account; star/public fork and explicit individual activation required. Offline research only; no live market operation, deployment, signing or funds.
+- `CV-GP-05` (#1125): Owner-approved Wave A; master #1120. 0.25 SOL equivalent unpaid and not escrowed; open unassigned. One active slot per account; star/public fork and explicit individual activation required. Offline research only; no live market operation, deployment, signing or funds.
+- `PO-GP-01` (#1126): Owner-approved Wave A; master #1120. 0.25 SOL equivalent unpaid and not escrowed; open unassigned. One active slot per account; star/public fork and explicit individual activation required. Offline research only; no live market operation, deployment, signing or funds.
+- `PO-GP-02` (#1127): Owner-approved Wave A; master #1120. 0.25 SOL equivalent unpaid and not escrowed; open unassigned. One active slot per account; star/public fork and explicit individual activation required. Offline research only; no live market operation, deployment, signing or funds.
+- `PO-GP-03` (#1128): Owner-approved Wave A; master #1120. 0.25 SOL equivalent unpaid and not escrowed; open unassigned. One active slot per account; star/public fork and explicit individual activation required. Offline research only; no live market operation, deployment, signing or funds.
+- `PO-GP-04` (#1129): Owner-approved Wave A; master #1120. 0.25 SOL equivalent unpaid and not escrowed; open unassigned. One active slot per account; star/public fork and explicit individual activation required. Offline research only; no live market operation, deployment, signing or funds.
+- `PO-GP-05` (#1130): Owner-approved Wave A; master #1120. 0.25 SOL equivalent unpaid and not escrowed; open unassigned. One active slot per account; star/public fork and explicit individual activation required. Offline research only; no live market operation, deployment, signing or funds.
+- `IMP-GP-01` (#1131): Owner-approved Wave A; master #1120. 0.25 SOL equivalent unpaid and not escrowed; open unassigned. One active slot per account; star/public fork and explicit individual activation required. Offline research only; no live market operation, deployment, signing or funds.
+- `IMP-GP-02` (#1132): Owner-approved Wave A; master #1120. 0.25 SOL equivalent unpaid and not escrowed; open unassigned. One active slot per account; star/public fork and explicit individual activation required. Offline research only; no live market operation, deployment, signing or funds.
+- `IMP-GP-03` (#1133): Owner-approved Wave A; master #1120. 0.25 SOL equivalent unpaid and not escrowed; open unassigned. One active slot per account; star/public fork and explicit individual activation required. Offline research only; no live market operation, deployment, signing or funds.
 - `crust-svm-1` (crust-svm#3): Round 2 (crust-svm) slot based on crust-svm PR #2 (merged at 227bdf9); activated for 1032311094 9:57 AM ET Dec 24. PR pending. Deadline 2027-01-06.
 - `crust-svm-2` (crust-svm#4): Accepted: Solizardking/crust-svm PR #16 (commit e8641a3) squash-merged into main (merge commit 84ed3a740a61221d23dbaee4940d7f109395cf58). Independently verified: all 5 elaborator bugs reproduced on 227bdf9 and fixed on e8641a3, lake test 126/126, 1,700/1,700 LiteSVM replay vectors, all four example .so SHA-256 hashes match 227bdf9, CrustSVM.Audit and leanchecker clean (no new axioms, no sorry). Submit address at bounty.crust.trade/claim.
 - `crust-svm-3` (crust-svm#5): Accepted: Solizardking/crust-svm PR #17 at 86c636a. Checked on 227bdf9 and on main 84ed3a7: 14/14 obligations proved with no extra axioms, ELF hash matches, 640 replay vectors with 0 mismatches. PR not merged yet. Submit address at bounty.crust.trade/claim.
