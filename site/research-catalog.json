@@ -1198,13 +1198,15 @@
       "title": "Instruction coverage and denominator audit"
     },
     {
-      "contributor": null,
+      "contributor": "Renggo897",
       "issue_url": "https://github.com/Solizardking/Crust/issues/1114",
-      "references": [],
+      "references": [
+        "https://github.com/Solizardking/Crust/issues/1114#issuecomment-8194911119"
+      ],
       "reward_sol": 0.25,
       "slot_id": "CV-EVID-04",
-      "stage": "open_for_activation",
-      "status": "open",
+      "stage": "activated_pr_pending",
+      "status": "active",
       "title": "Cross-platform receipt reproducibility review"
     },
     {

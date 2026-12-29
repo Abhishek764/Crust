@@ -1798,6 +1798,22 @@
       "community_entries": []
     },
     {
+      "github": "Renggo897",
+      "bounties": [
+        {
+          "slot_id": "CV-EVID-04",
+          "title": "Cross-platform receipt reproducibility review",
+          "issue": "https://github.com/Solizardking/Crust/issues/1114",
+          "status": "active",
+          "reward_sol": 0.25,
+          "references": [
+            "https://github.com/Solizardking/Crust/issues/1114#issuecomment-8194911119"
+          ]
+        }
+      ],
+      "community_entries": []
+    },
+    {
       "github": "rjrajput-web3",
       "bounties": [
         {
