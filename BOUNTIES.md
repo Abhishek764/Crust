@@ -18,8 +18,8 @@ Last GitHub sync: 2026-12-26T04:45:27Z
 | Metric | Slots | Amount |
 | --- | ---: | ---: |
 | **Total pool** | 202 | **50.50 SOL** |
-| Available to earn (open, unclaimed) | 11 | 2.75 SOL |
-| Claimed / active (in progress or awaiting review) | 51 | 12.75 SOL |
+| Available to earn (open, unclaimed) | 10 | 2.50 SOL |
+| Claimed / active (in progress or awaiting review) | 52 | 13.00 SOL |
 | Accepted, awaiting payout | 140 | 35.00 SOL |
 | Paid out | 0 | 0.00 SOL |
 
@@ -218,6 +218,7 @@ Every slot pays **0.25 SOL or the USDC equivalent** on Solana mainnet-beta. 50.5
 | `PO-CONF-01` | [#1107](https://github.com/Solizardking/Crust/issues/1107) | Percolator × Crust fictional observation conformance | [@599665118](https://github.com/599665118) | 0.25 SOL (or USDC equivalent) | 🟡 Active<br><sub>activated · PR pending</sub> | — |
 | `CV-EVID-03` | [#1112](https://github.com/Solizardking/Crust/issues/1112) | Instruction coverage and denominator audit | [@zhangtianruiwork-droid](https://github.com/zhangtianruiwork-droid) | 0.25 SOL (or USDC equivalent) | 🟡 Active<br><sub>activated · PR pending</sub> | — |
 | `CV-EVID-04` | [#1114](https://github.com/Solizardking/Crust/issues/1114) | Cross-platform receipt reproducibility review | [@Renggo897](https://github.com/Renggo897) | 0.25 SOL (or USDC equivalent) | 🟡 Active<br><sub>activated · PR pending</sub> | — |
+| `PO-GP-05` | [#1130](https://github.com/Solizardking/Crust/issues/1130) | Provider documentation review crosswalk | [@aried-muse](https://github.com/aried-muse) | 0.25 SOL (or USDC equivalent) | 🟡 Active<br><sub>activated · PR pending</sub> | — |
 | `IMP-GP-03` | [#1133](https://github.com/Solizardking/Crust/issues/1133) | Localization and glossary | [@imansetiadi27](https://github.com/imansetiadi27) | 0.25 SOL (or USDC equivalent) | 🟡 Active<br><sub>activated · PR pending</sub> | — |
 | `PO-EVID-02` | [#1146](https://github.com/Solizardking/Crust/issues/1146) | HIGH PRIORITY: independent M14 cross-platform evidence qualification | [@jefrinmsa](https://github.com/jefrinmsa) | 0.25 SOL (or USDC equivalent) | 🟡 Active<br><sub>activated · PR pending</sub> | — |
 | `DOCS-ID-02` | [#992](https://github.com/Solizardking/Crust/issues/992) | Indonesian FIRST-PROGRAM translation | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
@@ -228,7 +229,6 @@ Every slot pays **0.25 SOL or the USDC equivalent** on Solana mainnet-beta. 50.5
 | `PO-GP-01` | [#1126](https://github.com/Solizardking/Crust/issues/1126) | Issuer catalog evidence normalization | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
 | `PO-GP-02` | [#1127](https://github.com/Solizardking/Crust/issues/1127) | Market session and asset classification glossary | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
 | `PO-GP-03` | [#1128](https://github.com/Solizardking/Crust/issues/1128) | Catalog snapshot provenance manifest | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
-| `PO-GP-05` | [#1130](https://github.com/Solizardking/Crust/issues/1130) | Provider documentation review crosswalk | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
 | `IMP-GP-01` | [#1131](https://github.com/Solizardking/Crust/issues/1131) | Read-only catalog usability documentation | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
 | `IMP-GP-02` | [#1132](https://github.com/Solizardking/Crust/issues/1132) | Evidence export format | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
 
@@ -589,7 +589,7 @@ Linked PRs are pull requests that GitHub shows as cross-referenced from the issu
 - `PO-GP-02` (#1127): Owner-approved Wave A; master #1120. 0.25 SOL equivalent unpaid and not escrowed; open unassigned. One active slot per account; star/public fork and explicit individual activation required. Offline research only; no live market operation, deployment, signing or funds.
 - `PO-GP-03` (#1128): Owner-approved Wave A; master #1120. 0.25 SOL equivalent unpaid and not escrowed; open unassigned. One active slot per account; star/public fork and explicit individual activation required. Offline research only; no live market operation, deployment, signing or funds.
 - `PO-GP-04` (#1129): Owner-approved Wave A; master #1120. 0.25 SOL equivalent unpaid and not escrowed; open unassigned. One active slot per account; star/public fork and explicit individual activation required. Offline research only; no live market operation, deployment, signing or funds. Explicit owner selection after BUILD-10 closure, consent and sole preference, zero active and public fork verification; star self-attested. Wait for ledger merge before starting. Original reward and deadline unchanged, unpaid. Owner-approved scoped offline presentation acceptance at 1a85e4188f6ec849fd3e4f57a77b3d86aa89346f; independent 13 Git blobs, 10 manifest entries, six fictional cards and 34 contrast ratios matched. Tests/rebuild author-reported, manual AT not run, hosted CI unresolved. No oracle authentication, runtime or live market qualification. Original terms unchanged; unpaid.
-- `PO-GP-05` (#1130): Owner-approved Wave A; master #1120. 0.25 SOL equivalent unpaid and not escrowed; open unassigned. One active slot per account; star/public fork and explicit individual activation required. Offline research only; no live market operation, deployment, signing or funds.
+- `PO-GP-05` (#1130): Owner-approved Wave A; master #1120. 0.25 SOL equivalent unpaid and not escrowed; open unassigned. One active slot per account; star/public fork and explicit individual activation required. Offline research only; no live market operation, deployment, signing or funds. Owner-approved first applicant after scope consent, zero active assignments and public fork check; star self-attested. Human review, DCO and AI disclosure required. Wait for merged ledger before starting. No payout.
 - `IMP-GP-01` (#1131): Owner-approved Wave A; master #1120. 0.25 SOL equivalent unpaid and not escrowed; open unassigned. One active slot per account; star/public fork and explicit individual activation required. Offline research only; no live market operation, deployment, signing or funds.
 - `IMP-GP-02` (#1132): Owner-approved Wave A; master #1120. 0.25 SOL equivalent unpaid and not escrowed; open unassigned. One active slot per account; star/public fork and explicit individual activation required. Offline research only; no live market operation, deployment, signing or funds.
 - `IMP-GP-03` (#1133): Owner-approved Wave A; master #1120. 0.25 SOL equivalent unpaid and not escrowed; open unassigned. One active slot per account; star/public fork and explicit individual activation required. Offline research only; no live market operation, deployment, signing or funds. Owner selected applicant after consent, zero active slots and public fork check; star self-attested. Await merged ledger before starting. No payout.
