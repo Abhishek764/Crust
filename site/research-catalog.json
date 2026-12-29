@@ -2049,12 +2049,14 @@
       "contributor": "GalleylaCryptoCurrancy",
       "issue_url": "https://github.com/Solizardking/Crust/issues/933",
       "references": [
+        "https://github.com/Solizardking/Crust/pull/983",
+        "https://github.com/Solizardking/Crust/pull/983#issuecomment-8194045427",
         "https://github.com/Solizardking/Crust/issues/933#issuecomment-8158075598"
       ],
       "reward_sol": 0.25,
       "slot_id": "PL-14",
-      "stage": "activated_pr_pending",
-      "status": "active",
+      "stage": "accepted_awaiting_address",
+      "status": "accepted",
       "title": "Percolator promise-driven Crust verification research"
     },
     {
@@ -2070,13 +2072,15 @@
       "title": "Percolator × Crust fictional observation conformance"
     },
     {
-      "contributor": null,
+      "contributor": "jefrinmsa",
       "issue_url": "https://github.com/Solizardking/Crust/issues/1146",
-      "references": [],
+      "references": [
+        "https://github.com/Solizardking/Crust/issues/1146#issuecomment-8194046205"
+      ],
       "reward_sol": 0.25,
       "slot_id": "PO-EVID-02",
-      "stage": "open_for_activation",
-      "status": "open",
+      "stage": "activated_pr_pending",
+      "status": "active",
       "title": "HIGH PRIORITY: independent M14 cross-platform evidence qualification"
     },
     {
@@ -2355,12 +2359,14 @@
       "contributor": "wondxpt",
       "issue_url": "https://github.com/Solizardking/Crust/issues/1054",
       "references": [
+        "https://github.com/Solizardking/Crust/pull/1105",
+        "https://github.com/Solizardking/Crust/pull/1105#issuecomment-8194045798",
         "https://github.com/Solizardking/Crust/issues/1054#issuecomment-8167903232"
       ],
       "reward_sol": 0.25,
       "slot_id": "RC1-DX-01",
-      "stage": "activated_pr_pending",
-      "status": "active",
+      "stage": "accepted_awaiting_address",
+      "status": "accepted",
       "title": "Local Studio/MCP onboarding reliability and focused UX fix"
     },
     {
