@@ -430,12 +430,14 @@
       "contributor": "lendernode",
       "issue_url": "https://github.com/Solizardking/Crust/issues/950",
       "references": [
+        "https://github.com/Solizardking/Crust/pull/964",
+        "https://github.com/Solizardking/Crust/pull/964#issuecomment-8191887851",
         "https://github.com/Solizardking/Crust/issues/950#issuecomment-8155260933"
       ],
       "reward_sol": 0.25,
       "slot_id": "BS-02",
-      "stage": "activated_pr_pending",
-      "status": "active",
+      "stage": "accepted_awaiting_address",
+      "status": "accepted",
       "title": "Crust × Blueshift research: Independent fictional weight-model proof evidence"
     },
     {
@@ -2912,5 +2914,5 @@
       "title": "Round 2: close one core PR #2 limit (optimizer speedup, u128, or duplicate accounts)"
     }
   ],
-  "snapshot": "2026-12-29T16:16:00Z"
+  "snapshot": "2026-12-29T16:19:10Z"
 }

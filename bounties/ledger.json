@@ -5,7 +5,7 @@
   "payout_deadline": "2026-12-30",
   "payout_channel": "https://crust.trade/claim (automated claim form; no DMs)",
   "reward_note": "Each slot pays 0.25 SOL or the USDC equivalent on Solana mainnet-beta. Payout addresses are shared privately and never posted publicly.",
-  "updated_at": "2026-12-29T16:16:00Z",
+  "updated_at": "2026-12-29T16:19:10Z",
   "synced_at": "2026-12-26T04:45:27Z",
   "issues": {
     "108": {
@@ -8107,21 +8107,23 @@
       "contributor": "lendernode",
       "contributor_id": 359538271,
       "contributor_x": null,
-      "status": "active",
-      "stage": "activated_pr_pending",
+      "status": "accepted",
+      "stage": "accepted_awaiting_address",
       "reward_sol": 0.25,
       "reward_usdc_equivalent": false,
       "reward_label": "0.25 SOL",
       "deadline": "2027-01-06",
       "activated_at": "2026-12-28T15:31:02Z",
-      "accepted_at": null,
+      "accepted_at": "2026-12-29T16:16:00Z",
       "tx_signature": null,
       "paid_at": null,
       "paid_asset": null,
       "paid_amount": null,
-      "note": "Owner-approved 0.25 SOL commitment, not escrowed or paid. Independent benign offline research, no affiliation. One active slot; star/fork required for new slot; DCO and AI disclosure. No deployment, signing, funds, or broadcast. Owner approved activation after ledger and public repository eligibility check; stars self-attested, original terms preserved, no payout. Fresh post-activation deliverables required.",
+      "note": "Owner-approved 0.25 SOL commitment, not escrowed or paid. Independent benign offline research, no affiliation. One active slot; star/fork required for new slot; DCO and AI disclosure. No deployment, signing, funds, or broadcast. Owner approved activation after ledger and public repository eligibility check; stars self-attested, original terms preserved, no payout. Fresh post-activation deliverables required. Maintainer reconciled merged PR #964 (7553b7dc5839fe08fda16b84621b9a22434df1ba) on Dec 29; scoped educational evidence only. Original reward and deadline unchanged; unpaid.",
       "claim_require_star_and_fork": true,
-      "activation_comment_url": "https://github.com/Solizardking/Crust/issues/950#issuecomment-8155260933"
+      "activation_comment_url": "https://github.com/Solizardking/Crust/issues/950#issuecomment-8155260933",
+      "pr_url": "https://github.com/Solizardking/Crust/pull/964",
+      "acceptance_comment_url": "https://github.com/Solizardking/Crust/pull/964#issuecomment-8191887851"
     },
     {
       "slot_id": "BS-03",
