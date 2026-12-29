@@ -683,6 +683,16 @@
             "https://github.com/Solizardking/Crust/pull/1164#issuecomment-8195938388",
             "https://github.com/Solizardking/Crust/issues/1122#issuecomment-8194521089"
           ]
+        },
+        {
+          "slot_id": "CV-GP-03",
+          "title": "Qualification dashboard accessibility",
+          "issue": "https://github.com/Solizardking/Crust/issues/1123",
+          "status": "active",
+          "reward_sol": 0.25,
+          "references": [
+            "https://github.com/Solizardking/Crust/issues/1123#issuecomment-8196214804"
+          ]
         }
       ],
       "community_entries": []
