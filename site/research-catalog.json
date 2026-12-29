@@ -650,12 +650,14 @@
       "contributor": "Sir1usZ",
       "issue_url": "https://github.com/Solizardking/Crust/issues/734",
       "references": [
+        "https://github.com/Solizardking/Crust/pull/900",
+        "https://github.com/Solizardking/Crust/pull/900#issuecomment-8192446638",
         "https://github.com/Solizardking/Crust/issues/734#issuecomment-8129723539"
       ],
       "reward_sol": 0.25,
       "slot_id": "BUILD-10",
-      "stage": "activated_pr_pending",
-      "status": "active",
+      "stage": "accepted_awaiting_address",
+      "status": "accepted",
       "title": "Native Builder: Reusable stdlib contribution or builder template"
     },
     {
@@ -2914,5 +2916,5 @@
       "title": "Round 2: close one core PR #2 limit (optimizer speedup, u128, or duplicate accounts)"
     }
   ],
-  "snapshot": "2026-12-29T16:19:10Z"
+  "snapshot": "2026-12-29T16:35:20Z"
 }
