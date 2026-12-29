@@ -2089,6 +2089,16 @@
             "https://github.com/Solizardking/Crust/pull/900#issuecomment-8192446638",
             "https://github.com/Solizardking/Crust/issues/734#issuecomment-8129723539"
           ]
+        },
+        {
+          "slot_id": "PO-GP-04",
+          "title": "Observation evidence presentation",
+          "issue": "https://github.com/Solizardking/Crust/issues/1129",
+          "status": "active",
+          "reward_sol": 0.25,
+          "references": [
+            "https://github.com/Solizardking/Crust/issues/1129#issuecomment-8194768600"
+          ]
         }
       ],
       "community_entries": []

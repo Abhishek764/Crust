@@ -2120,13 +2120,15 @@
       "title": "Catalog snapshot provenance manifest"
     },
     {
-      "contributor": null,
+      "contributor": "Sir1usZ",
       "issue_url": "https://github.com/Solizardking/Crust/issues/1129",
-      "references": [],
+      "references": [
+        "https://github.com/Solizardking/Crust/issues/1129#issuecomment-8194768600"
+      ],
       "reward_sol": 0.25,
       "slot_id": "PO-GP-04",
-      "stage": "open_for_activation",
-      "status": "open",
+      "stage": "activated_pr_pending",
+      "status": "active",
       "title": "Observation evidence presentation"
     },
     {
