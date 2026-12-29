@@ -2554,6 +2554,16 @@
             "https://github.com/Solizardking/Crust/pull/1105#issuecomment-8194045798",
             "https://github.com/Solizardking/Crust/issues/1054#issuecomment-8167903232"
           ]
+        },
+        {
+          "slot_id": "CV-EVID-01",
+          "title": "Independent validator qualification evidence review",
+          "issue": "https://github.com/Solizardking/Crust/issues/1108",
+          "status": "active",
+          "reward_sol": 0.25,
+          "references": [
+            "https://github.com/Solizardking/Crust/issues/1108#issuecomment-8197001749"
+          ]
         }
       ],
       "community_entries": []
@@ -2682,6 +2692,16 @@
             "https://github.com/Solizardking/Crust/pull/927",
             "https://github.com/Solizardking/Crust/pull/927#issuecomment-8137704744",
             "https://github.com/Solizardking/Crust/issues/762#issuecomment-8129723331"
+          ]
+        },
+        {
+          "slot_id": "CV-EVID-03",
+          "title": "Instruction coverage and denominator audit",
+          "issue": "https://github.com/Solizardking/Crust/issues/1112",
+          "status": "active",
+          "reward_sol": 0.25,
+          "references": [
+            "https://github.com/Solizardking/Crust/issues/1112#issuecomment-8197002078"
           ]
         }
       ],
