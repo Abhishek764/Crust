@@ -271,10 +271,17 @@ class Ledger:
                 "latest_problems": [{"slot": s, "what": w} for s, w in self.db.execute("SELECT slot, what FROM problems ORDER BY rowid DESC LIMIT 10")]}
 
 
+class StartupUnavailable(OSError):
+    """Temporary RPC unavailability during startup."""
+
+
 class Observer:
     def __init__(self, rpc, folder):
         self.rpc = rpc
-        genesis = rpc("getGenesisHash")
+        try:
+            genesis = rpc("getGenesisHash")
+        except OSError as exc:
+            raise StartupUnavailable("RPC initialization unavailable") from exc
         if genesis == MAINNET:
             raise Refused("this observer does not follow mainnet")
         if genesis != DEVNET and not rpc.local:
@@ -333,6 +340,46 @@ class Observer:
         return {"healthy": since < STALE, "seconds_since_block": round(since) if self.stored_at else None, **self.status}
 
 
+
+class StartupStatus:
+    """Keep serving a truthful status while an unavailable RPC recovers."""
+
+    def __init__(self, rpc):
+        self.rpc = rpc
+        self.stop = threading.Event()
+        self.observer = None
+        self.status = self.waiting_status("waiting for RPC initialization")
+
+    def waiting_status(self, message):
+        return {"schema": "crust/observer-status/v1", "cluster": "unconfirmed", "server": self.rpc.name,
+                "slot": None, "height": None, "blockhash": None, "block_time": None, "slots_behind": None,
+                "last_error": message, "observing_since": None, "totals": {}, "gaps": 0, "problems": 0,
+                "latest_problems": [], "not_checked": ["RPC identity and chain data not yet established"],
+                "scope": "Read-only observer. Not a validator; startup waiting.",
+                "healthy": False, "seconds_since_block": None}
+
+    def health(self):
+        observer = self.observer
+        return observer.health() if observer is not None else self.status.copy()
+
+    def initialize(self, folder):
+        delay = 15
+        while not self.stop.is_set():
+            try:
+                observer = Observer(self.rpc, folder)
+            except StartupUnavailable:
+                # Do not log credentials or mark unavailable chain observations healthy.
+                self.status = self.waiting_status("RPC unavailable; waiting")
+                log.warning("observer initialization unavailable; retrying in %d s", delay)
+                self.stop.wait(delay)
+                delay = min(delay * 2, 120)
+            else:
+                observer.stop = self.stop
+                self.observer = observer
+                return observer
+        return None
+
+
 def page(status):
     totals, behind = status["totals"], status["slots_behind"]
     state = "not following" if not status["healthy"] else "waiting" if status["seconds_since_block"] > QUIET else "behind" if behind is None or behind > NEAR else "following"
@@ -370,6 +417,8 @@ def serve(observer, bind, port):
                 kind, body, code = "text/html; charset=utf-8", page(status), 200
             elif self.path == "/status.json":
                 kind, body, code = "application/json", json.dumps(status, indent=2), 200
+            elif self.path == "/live":
+                kind, body, code = "text/plain", "ok", 200
             elif self.path == "/health":
                 kind, body, code = "text/plain", "ok" if status["healthy"] else "stale", 200 if status["healthy"] else 503
             else:
@@ -402,16 +451,21 @@ def main():
     parser.add_argument("--seconds", type=float, help="stop after this time")
     args = parser.parse_args()
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(message)s")
-    observer = Observer(Rpc(os.environ.get("OBSERVER_RPC_URL", PUBLIC), args.rate), args.data)
-    server = serve(observer, args.bind, args.port)
+    startup = StartupStatus(Rpc(os.environ.get("OBSERVER_RPC_URL", PUBLIC), args.rate))
+    server = serve(startup, args.bind, args.port)
     for name in (signal.SIGTERM, signal.SIGINT):
-        signal.signal(name, lambda *_: observer.stop.set())
+        signal.signal(name, lambda *_: startup.stop.set())
     if args.seconds:
-        threading.Timer(args.seconds, observer.stop.set).start()
-    log.info("following %s; status on http://%s:%d/", observer.cluster, args.bind, args.port)
-    observer.run()
-    server.shutdown()
-    print(json.dumps(observer.status, indent=2))
+        threading.Timer(args.seconds, startup.stop.set).start()
+    try:
+        observer = startup.initialize(args.data)
+        if observer is not None:
+            log.info("following %s; status on http://%s:%d/", observer.cluster, args.bind, args.port)
+            observer.run()
+            print(json.dumps(observer.status, indent=2))
+    finally:
+        server.shutdown()
+        server.server_close()
 
 
 if __name__ == "__main__":
