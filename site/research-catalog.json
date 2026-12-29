@@ -1762,12 +1762,14 @@
       "contributor": "BobAshfordWorks",
       "issue_url": "https://github.com/Solizardking/Crust/issues/422",
       "references": [
+        "https://github.com/Solizardking/Crust/pull/645",
+        "https://github.com/Solizardking/Crust/pull/645#issuecomment-8193506664",
         "https://github.com/Solizardking/Crust/issues/422#issuecomment-8053729394"
       ],
       "reward_sol": 0.25,
       "slot_id": "MB-05",
-      "stage": "activated_pr_pending",
-      "status": "active",
+      "stage": "accepted_awaiting_address",
+      "status": "accepted",
       "title": "MagicBlock: adversarial search for a model mismatch"
     },
     {
