@@ -1085,6 +1085,16 @@
             "https://github.com/Solizardking/Crust/pull/983#issuecomment-8194045427",
             "https://github.com/Solizardking/Crust/issues/933#issuecomment-8158075598"
           ]
+        },
+        {
+          "slot_id": "CV-GP-01",
+          "title": "Receipt schema compatibility",
+          "issue": "https://github.com/Solizardking/Crust/issues/1121",
+          "status": "active",
+          "reward_sol": 0.25,
+          "references": [
+            "https://github.com/Solizardking/Crust/issues/1121#issuecomment-8194286056"
+          ]
         }
       ],
       "community_entries": []
