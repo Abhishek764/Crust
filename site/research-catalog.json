@@ -946,6 +946,16 @@
       "title": "Crust Client onboarding and developer experience"
     },
     {
+      "contributor": null,
+      "issue_url": "https://github.com/Solizardking/Crust/issues/1118",
+      "references": [],
+      "reward_sol": 0.25,
+      "slot_id": "COMP-EVID-01",
+      "stage": "open_for_activation",
+      "status": "open",
+      "title": "Independent compiler-pin and receipt provenance review"
+    },
+    {
       "contributor": "TANGJIE-0212",
       "issue_url": "https://github.com/Solizardking/Crust/issues/942",
       "references": [

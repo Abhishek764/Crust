@@ -17,13 +17,13 @@ Last GitHub sync: 2026-12-26T04:45:27Z
 
 | Metric | Slots | Amount |
 | --- | ---: | ---: |
-| **Total pool** | 201 | **50.25 SOL** |
-| Available to earn (open, unclaimed) | 19 | 4.75 SOL |
+| **Total pool** | 202 | **50.50 SOL** |
+| Available to earn (open, unclaimed) | 20 | 5.00 SOL |
 | Claimed / active (in progress or awaiting review) | 51 | 12.75 SOL |
 | Accepted, awaiting payout | 131 | 32.75 SOL |
 | Paid out | 0 | 0.00 SOL |
 
-Every slot pays **0.25 SOL or the USDC equivalent** on Solana mainnet-beta. 50.25 SOL is still committed and unpaid.
+Every slot pays **0.25 SOL or the USDC equivalent** on Solana mainnet-beta. 50.50 SOL is still committed and unpaid.
 
 ## Slots
 
@@ -217,6 +217,7 @@ Every slot pays **0.25 SOL or the USDC equivalent** on Solana mainnet-beta. 50.2
 | `CV-EVID-03` | [#1112](https://github.com/Solizardking/Crust/issues/1112) | Instruction coverage and denominator audit | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
 | `CV-EVID-02` | [#1113](https://github.com/Solizardking/Crust/issues/1113) | Checkpoint and recovery receipt review | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
 | `CV-EVID-04` | [#1114](https://github.com/Solizardking/Crust/issues/1114) | Cross-platform receipt reproducibility review | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
+| `COMP-EVID-01` | [#1118](https://github.com/Solizardking/Crust/issues/1118) | Independent compiler-pin and receipt provenance review | — (unclaimed) | 0.25 SOL | 🟢 Open<br><sub>open for activation</sub> | — |
 | `CV-GP-01` | [#1121](https://github.com/Solizardking/Crust/issues/1121) | Receipt schema compatibility | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
 | `CV-GP-02` | [#1122](https://github.com/Solizardking/Crust/issues/1122) | Offline evidence bundle packaging | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
 | `CV-GP-03` | [#1123](https://github.com/Solizardking/Crust/issues/1123) | Qualification dashboard accessibility | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
@@ -371,6 +372,7 @@ Every slot pays **0.25 SOL or the USDC equivalent** on Solana mainnet-beta. 50.2
 | [#1112 [Bounty] CV-EVID-03: Instruction coverage and denominator audit (0.25 SOL)](https://github.com/Solizardking/Crust/issues/1112) | open | 0 | — | — |
 | [#1113 [Bounty] CV-EVID-02: Checkpoint and recovery receipt review (0.25 SOL)](https://github.com/Solizardking/Crust/issues/1113) | open | 0 | — | — |
 | [#1114 [Bounty] CV-EVID-04: Cross-platform receipt reproducibility review (0.25 SOL)](https://github.com/Solizardking/Crust/issues/1114) | open | 0 | — | — |
+| [#1118 [Bounty] COMP-EVID-01: independent compiler-pin and receipt provenance review (0.25 SOL)](https://github.com/Solizardking/Crust/issues/1118) | open | 1 | [@Solizardking](https://github.com/Solizardking/Crust/issues/1118#issuecomment-8189826115) · 2026-12-29T15:05:35Z | — |
 | [#1121 [Bounty] CV-GP-01: Receipt schema compatibility (0.25 SOL equivalent)](https://github.com/Solizardking/Crust/issues/1121) | open | 0 | — | — |
 | [#1122 [Bounty] CV-GP-02: Offline evidence bundle packaging (0.25 SOL equivalent)](https://github.com/Solizardking/Crust/issues/1122) | open | 0 | — | — |
 | [#1123 [Bounty] CV-GP-03: Qualification dashboard accessibility (0.25 SOL equivalent)](https://github.com/Solizardking/Crust/issues/1123) | open | 0 | — | — |
@@ -577,6 +579,7 @@ Linked PRs are pull requests that GitHub shows as cross-referenced from the issu
 - `CV-EVID-03` (#1112): Owner-approved 0.25 SOL equivalent, unpaid and not escrowed; one active slot per contributor, prior activation, exact pins, DCO and AI disclosure. Documentation-only offline review. Conditional candidate @zhangtianruiwork-droid; consent and eligibility confirmation required before explicit activation. No payment.
 - `CV-EVID-02` (#1113): Owner-approved 0.25 SOL equivalent, unpaid and not escrowed; one active slot per contributor, prior activation, exact pins, DCO and AI disclosure. Documentation-only offline review. Conditional candidate @Jarvis-184; consent and eligibility confirmation required before explicit activation. No payment.
 - `CV-EVID-04` (#1114): Owner-approved 0.25 SOL equivalent, unpaid and not escrowed; one active slot per contributor, prior activation, exact pins, DCO and AI disclosure. Documentation-only offline review. Conditional candidate @Renggo897; consent and eligibility confirmation required before explicit activation. No payment.
+- `COMP-EVID-01` (#1118): Owner-approved 0.25 SOL unpaid and not escrowed. Conditional candidate @truckmanacompany-stack after STK-01 closure; consent, zero-active and star/public fork confirmation required before activation. Offline documentation only; no network execution, signing, deployment, or funds.
 - `CV-GP-01` (#1121): Owner-approved Wave A; master #1120. 0.25 SOL equivalent unpaid and not escrowed; open unassigned. One active slot per account; star/public fork and explicit individual activation required. Offline research only; no live market operation, deployment, signing or funds.
 - `CV-GP-02` (#1122): Owner-approved Wave A; master #1120. 0.25 SOL equivalent unpaid and not escrowed; open unassigned. One active slot per account; star/public fork and explicit individual activation required. Offline research only; no live market operation, deployment, signing or funds.
 - `CV-GP-03` (#1123): Owner-approved Wave A; master #1120. 0.25 SOL equivalent unpaid and not escrowed; open unassigned. One active slot per account; star/public fork and explicit individual activation required. Offline research only; no live market operation, deployment, signing or funds.
