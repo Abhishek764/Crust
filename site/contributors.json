@@ -1,6 +1,6 @@
 {
   "schema": "crust/contributor-directory/v1",
-  "snapshot": "2026-12-29T20:04:20Z",
+  "snapshot": "2026-12-29T20:15:59Z",
   "contributors": [
     {
       "github": "0sumTX",
@@ -722,9 +722,11 @@
           "slot_id": "CQ-04",
           "title": "CQ race: native query pipeline optimization",
           "issue": "https://github.com/Solizardking/Crust/issues/884",
-          "status": "active",
+          "status": "accepted",
           "reward_sol": 0.25,
           "references": [
+            "https://github.com/Solizardking/Crust/pull/903",
+            "https://github.com/Solizardking/Crust/pull/903#issuecomment-8198564708",
             "https://github.com/Solizardking/Crust/issues/884#issuecomment-8129722621"
           ]
         }

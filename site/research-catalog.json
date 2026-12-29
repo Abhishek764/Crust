@@ -1039,12 +1039,14 @@
       "contributor": "deliremzi80",
       "issue_url": "https://github.com/Solizardking/Crust/issues/884",
       "references": [
+        "https://github.com/Solizardking/Crust/pull/903",
+        "https://github.com/Solizardking/Crust/pull/903#issuecomment-8198564708",
         "https://github.com/Solizardking/Crust/issues/884#issuecomment-8129722621"
       ],
       "reward_sol": 0.25,
       "slot_id": "CQ-04",
-      "stage": "activated_pr_pending",
-      "status": "active",
+      "stage": "accepted_awaiting_address",
+      "status": "accepted",
       "title": "CQ race: native query pipeline optimization"
     },
     {
@@ -2974,5 +2976,5 @@
       "title": "Round 2: close one core PR #2 limit (optimizer speedup, u128, or duplicate accounts)"
     }
   ],
-  "snapshot": "2026-12-29T20:04:20Z"
+  "snapshot": "2026-12-29T20:15:59Z"
 }

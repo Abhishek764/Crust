@@ -5,7 +5,7 @@
   "payout_deadline": "2026-12-30",
   "payout_channel": "https://crust.trade/claim (automated claim form; no DMs)",
   "reward_note": "Each slot pays 0.25 SOL or the USDC equivalent on Solana mainnet-beta. Payout addresses are shared privately and never posted publicly.",
-  "updated_at": "2026-12-29T20:04:20Z",
+  "updated_at": "2026-12-29T20:15:59Z",
   "synced_at": "2026-12-26T04:45:27Z",
   "issues": {
     "108": {
@@ -7921,21 +7921,23 @@
       "contributor": "deliremzi80",
       "contributor_id": 201001665,
       "contributor_x": null,
-      "status": "active",
-      "stage": "activated_pr_pending",
+      "status": "accepted",
+      "stage": "accepted_awaiting_address",
       "reward_sol": 0.25,
       "reward_usdc_equivalent": true,
       "reward_label": "0.25 SOL (or USDC equivalent)",
       "deadline": "2027-01-06",
       "activated_at": "2026-12-27T20:27:12Z",
-      "accepted_at": null,
+      "accepted_at": "2026-12-29T20:15:59Z",
       "tx_signature": null,
       "paid_at": null,
       "paid_asset": null,
       "paid_amount": null,
-      "note": "Owner-approved 0.25 SOL commitment, not escrowed or paid. Offline research only; star and fork before activation; one active slot per account. DCO and AI disclosure. Claims only after universal portal opening; no DMs. Owner approved activation on December 27; ledger showed no other active assignment. Original published terms preserved. Activation: https://github.com/Solizardking/Crust/issues/884#issuecomment-8129722621. No payment.",
+      "note": "Owner-approved 0.25 SOL commitment, not escrowed or paid. Offline research only; star and fork before activation; one active slot per account. DCO and AI disclosure. Claims only after universal portal opening; no DMs. Owner approved activation on December 27; ledger showed no other active assignment. Original published terms preserved. Activation: https://github.com/Solizardking/Crust/issues/884#issuecomment-8129722621. No payment. Owner-approved scoped ordinary optimization evidence at 6a2b7450f42d42b29f905a90eb9edd908b9e1f89: prior independent five corpus hashes and ten output digests matched; revised scope records smaller regressions, toolchain and race limits. Full jq/Kova race and verifier controls not independently qualified; stacked code not merged. Original terms unchanged; unpaid.",
       "claim_require_star_and_fork": true,
-      "activation_comment_url": "https://github.com/Solizardking/Crust/issues/884#issuecomment-8129722621"
+      "activation_comment_url": "https://github.com/Solizardking/Crust/issues/884#issuecomment-8129722621",
+      "pr_url": "https://github.com/Solizardking/Crust/pull/903",
+      "acceptance_comment_url": "https://github.com/Solizardking/Crust/pull/903#issuecomment-8198564708"
     },
     {
       "slot_id": "DOCS-ZH-TW-01",
