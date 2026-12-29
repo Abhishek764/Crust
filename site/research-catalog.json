@@ -1208,13 +1208,15 @@
       "title": "Cross-platform receipt reproducibility review"
     },
     {
-      "contributor": null,
+      "contributor": "GalleylaCryptoCurrancy",
       "issue_url": "https://github.com/Solizardking/Crust/issues/1121",
-      "references": [],
+      "references": [
+        "https://github.com/Solizardking/Crust/issues/1121#issuecomment-8194286056"
+      ],
       "reward_sol": 0.25,
       "slot_id": "CV-GP-01",
-      "stage": "open_for_activation",
-      "status": "open",
+      "stage": "activated_pr_pending",
+      "status": "active",
       "title": "Receipt schema compatibility"
     },
     {
