@@ -1078,9 +1078,11 @@
           "slot_id": "PL-14",
           "title": "Percolator promise-driven Crust verification research",
           "issue": "https://github.com/Solizardking/Crust/issues/933",
-          "status": "active",
+          "status": "accepted",
           "reward_sol": 0.25,
           "references": [
+            "https://github.com/Solizardking/Crust/pull/983",
+            "https://github.com/Solizardking/Crust/pull/983#issuecomment-8194045427",
             "https://github.com/Solizardking/Crust/issues/933#issuecomment-8158075598"
           ]
         }
@@ -1221,6 +1223,16 @@
             "https://github.com/Solizardking/Crust/pull/968",
             "https://github.com/Solizardking/Crust/issues/949#issuecomment-8157234779",
             "https://github.com/Solizardking/Crust/issues/949#issuecomment-8155261325"
+          ]
+        },
+        {
+          "slot_id": "PO-EVID-02",
+          "title": "HIGH PRIORITY: independent M14 cross-platform evidence qualification",
+          "issue": "https://github.com/Solizardking/Crust/issues/1146",
+          "status": "active",
+          "reward_sol": 0.25,
+          "references": [
+            "https://github.com/Solizardking/Crust/issues/1146#issuecomment-8194046205"
           ]
         }
       ],
@@ -2463,9 +2475,11 @@
           "slot_id": "RC1-DX-01",
           "title": "Local Studio/MCP onboarding reliability and focused UX fix",
           "issue": "https://github.com/Solizardking/Crust/issues/1054",
-          "status": "active",
+          "status": "accepted",
           "reward_sol": 0.25,
           "references": [
+            "https://github.com/Solizardking/Crust/pull/1105",
+            "https://github.com/Solizardking/Crust/pull/1105#issuecomment-8194045798",
             "https://github.com/Solizardking/Crust/issues/1054#issuecomment-8167903232"
           ]
         }
