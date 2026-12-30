@@ -2092,6 +2092,26 @@
       "title": "Percolator promise-driven Crust verification research"
     },
     {
+      "contributor": null,
+      "issue_url": "https://github.com/Solizardking/Crust/issues/1201",
+      "references": [],
+      "reward_sol": 0.25,
+      "slot_id": "PO-ABI-01",
+      "stage": "open_for_activation",
+      "status": "open",
+      "title": "Exact wrapper account and price-scaling review"
+    },
+    {
+      "contributor": null,
+      "issue_url": "https://github.com/Solizardking/Crust/issues/1200",
+      "references": [],
+      "reward_sol": 0.25,
+      "slot_id": "PO-AUTH-01",
+      "stage": "open_for_activation",
+      "status": "open",
+      "title": "Authenticated receiver provenance review"
+    },
+    {
       "contributor": "599665118",
       "issue_url": "https://github.com/Solizardking/Crust/issues/1107",
       "references": [
@@ -2172,6 +2192,46 @@
       "stage": "activated_pr_pending",
       "status": "active",
       "title": "Provider documentation review crosswalk"
+    },
+    {
+      "contributor": null,
+      "issue_url": "https://github.com/Solizardking/Crust/issues/1202",
+      "references": [],
+      "reward_sol": 0.25,
+      "slot_id": "PO-LIFE-01",
+      "stage": "open_for_activation",
+      "status": "open",
+      "title": "Test-only local market lifecycle evidence checklist"
+    },
+    {
+      "contributor": null,
+      "issue_url": "https://github.com/Solizardking/Crust/issues/1198",
+      "references": [],
+      "reward_sol": 0.25,
+      "slot_id": "PO-PERSIST-01",
+      "stage": "open_for_activation",
+      "status": "open",
+      "title": "Localnet persistence and restart receipt format"
+    },
+    {
+      "contributor": null,
+      "issue_url": "https://github.com/Solizardking/Crust/issues/1199",
+      "references": [],
+      "reward_sol": 0.25,
+      "slot_id": "PO-PERSIST-02",
+      "stage": "open_for_activation",
+      "status": "open",
+      "title": "Independent persistent-state evidence review"
+    },
+    {
+      "contributor": null,
+      "issue_url": "https://github.com/Solizardking/Crust/issues/1203",
+      "references": [],
+      "reward_sol": 0.25,
+      "slot_id": "PO-READY-01",
+      "stage": "open_for_activation",
+      "status": "open",
+      "title": "Independent Devnet readiness dossier"
     },
     {
       "contributor": "rjrajput-web3",
@@ -2986,5 +3046,5 @@
       "title": "Round 2: close one core PR #2 limit (optimizer speedup, u128, or duplicate accounts)"
     }
   ],
-  "snapshot": "2026-12-30T00:12:46Z"
+  "snapshot": "2026-12-30T00:57:34Z"
 }

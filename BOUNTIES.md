@@ -17,13 +17,13 @@ Last GitHub sync: 2026-12-26T04:45:27Z
 
 | Metric | Slots | Amount |
 | --- | ---: | ---: |
-| **Total pool** | 202 | **50.50 SOL** |
-| Available to earn (open, unclaimed) | 7 | 1.75 SOL |
+| **Total pool** | 208 | **52.00 SOL** |
+| Available to earn (open, unclaimed) | 13 | 3.25 SOL |
 | Claimed / active (in progress or awaiting review) | 54 | 13.50 SOL |
 | Accepted, awaiting payout | 141 | 35.25 SOL |
 | Paid out | 0 | 0.00 SOL |
 
-Every slot pays **0.25 SOL or the USDC equivalent** on Solana mainnet-beta. 50.50 SOL is still committed and unpaid.
+Every slot pays **0.25 SOL or the USDC equivalent** on Solana mainnet-beta. 52.00 SOL is still committed and unpaid.
 
 ## Slots
 
@@ -231,6 +231,12 @@ Every slot pays **0.25 SOL or the USDC equivalent** on Solana mainnet-beta. 50.5
 | `PO-GP-02` | [#1127](https://github.com/Solizardking/Crust/issues/1127) | Market session and asset classification glossary | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
 | `IMP-GP-01` | [#1131](https://github.com/Solizardking/Crust/issues/1131) | Read-only catalog usability documentation | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
 | `IMP-GP-02` | [#1132](https://github.com/Solizardking/Crust/issues/1132) | Evidence export format | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
+| `PO-PERSIST-01` | [#1198](https://github.com/Solizardking/Crust/issues/1198) | Localnet persistence and restart receipt format | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
+| `PO-PERSIST-02` | [#1199](https://github.com/Solizardking/Crust/issues/1199) | Independent persistent-state evidence review | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
+| `PO-AUTH-01` | [#1200](https://github.com/Solizardking/Crust/issues/1200) | Authenticated receiver provenance review | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
+| `PO-ABI-01` | [#1201](https://github.com/Solizardking/Crust/issues/1201) | Exact wrapper account and price-scaling review | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
+| `PO-LIFE-01` | [#1202](https://github.com/Solizardking/Crust/issues/1202) | Test-only local market lifecycle evidence checklist | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
+| `PO-READY-01` | [#1203](https://github.com/Solizardking/Crust/issues/1203) | Independent Devnet readiness dossier | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
 
 ## Live GitHub activity
 
@@ -387,6 +393,12 @@ Every slot pays **0.25 SOL or the USDC equivalent** on Solana mainnet-beta. 50.5
 | [#1132 [Bounty] IMP-GP-02: Evidence export format (0.25 SOL equivalent)](https://github.com/Solizardking/Crust/issues/1132) | open | 0 | — | — |
 | [#1133 [Bounty] IMP-GP-03: Localization and glossary (0.25 SOL equivalent)](https://github.com/Solizardking/Crust/issues/1133) | open | 0 | — | — |
 | [#1146 PO-EVID-02 — HIGH PRIORITY: independent M14 cross-platform evidence qualification](https://github.com/Solizardking/Crust/issues/1146) | open | 0 | — | — |
+| [#1198 [Bounty] PO-PERSIST-01: Localnet persistence and restart receipt format (0.25 SOL equivalent)](https://github.com/Solizardking/Crust/issues/1198) | open | 0 | — | — |
+| [#1199 [Bounty] PO-PERSIST-02: Independent persistent-state evidence review (0.25 SOL equivalent)](https://github.com/Solizardking/Crust/issues/1199) | open | 0 | — | — |
+| [#1200 [Bounty] PO-AUTH-01: Authenticated receiver provenance review (0.25 SOL equivalent)](https://github.com/Solizardking/Crust/issues/1200) | open | 0 | — | — |
+| [#1201 [Bounty] PO-ABI-01: Exact wrapper account and price-scaling review (0.25 SOL equivalent)](https://github.com/Solizardking/Crust/issues/1201) | open | 0 | — | — |
+| [#1202 [Bounty] PO-LIFE-01: Test-only local market lifecycle evidence checklist (0.25 SOL equivalent)](https://github.com/Solizardking/Crust/issues/1202) | open | 0 | — | — |
+| [#1203 [Bounty] PO-READY-01: Independent Devnet readiness dossier (0.25 SOL equivalent)](https://github.com/Solizardking/Crust/issues/1203) | open | 0 | — | — |
 | [crust-svm#3 [Bounty][Round 2] Cross-platform reproduction & leanchecker audit (0.25 SOL)](https://github.com/Solizardking/crust-svm/issues/3) | open | 17 | [@BobAshfordWorks](https://github.com/Solizardking/crust-svm/issues/3#issuecomment-8074342221) · 2026-12-25T19:15:14Z | [#9](https://github.com/Solizardking/crust-svm/pull/9) (open, @kevkaseeker-source), [#11](https://github.com/Solizardking/crust-svm/pull/11) (open, @boopy253), [#15](https://github.com/Solizardking/crust-svm/pull/15) (open, @1032311094) |
 | [crust-svm#4 [Bounty][Round 2] TCB audit of CrustSVM/Core.lean & CrustSVM/Frontend/Elab.lean (0.25 SOL)](https://github.com/Solizardking/crust-svm/issues/4) | closed | 12 | [@Solizardking](https://github.com/Solizardking/crust-svm/issues/4#issuecomment-8039517311) · 2026-12-24T16:29:42Z | [#10](https://github.com/Solizardking/crust-svm/pull/10) (open, @kevkaseeker-source), [#14](https://github.com/Solizardking/crust-svm/pull/14) (closed, @devtino2605), [#16](https://github.com/Solizardking/crust-svm/pull/16) (merged, @devtino2605) |
 | [crust-svm#5 [Bounty][Round 2] New real-world .crust program with proved ensures & LiteSVM replay (0.25 SOL)](https://github.com/Solizardking/crust-svm/issues/5) | open | 14 | [@TANGJIE-0212](https://github.com/Solizardking/crust-svm/issues/5#issuecomment-8060317519) · 2026-12-25T07:56:08Z | [#12](https://github.com/Solizardking/crust-svm/pull/12) (open, @boopy253), [#17](https://github.com/Solizardking/crust-svm/pull/17) (merged, @TANGJIE-0212) |
@@ -594,6 +606,12 @@ Linked PRs are pull requests that GitHub shows as cross-referenced from the issu
 - `IMP-GP-02` (#1132): Owner-approved Wave A; master #1120. 0.25 SOL equivalent unpaid and not escrowed; open unassigned. One active slot per account; star/public fork and explicit individual activation required. Offline research only; no live market operation, deployment, signing or funds.
 - `IMP-GP-03` (#1133): Owner-approved Wave A; master #1120. 0.25 SOL equivalent unpaid and not escrowed; open unassigned. One active slot per account; star/public fork and explicit individual activation required. Offline research only; no live market operation, deployment, signing or funds. Owner selected applicant after consent, zero active slots and public fork check; star self-attested. Await merged ledger before starting. No payout.
 - `PO-EVID-02` (#1146): Extremely important owner-approved research priority; 0.25 SOL equivalent unpaid and not escrowed. Open and unassigned; one active slot per contributor, star/public fork and individual activation required. No payment, deployment or live activity. Owner-approved sole activation after scope consent, verified public fork, star self-attested and zero active check. Wait for ledger merge before starting; no payout.
+- `PO-PERSIST-01` (#1198): Owner-approved Road to Persistent Markets, master #1197. Existing terms preserved; unpaid and not escrowed; open unassigned. One active slot per contributor, explicit selection after star and public fork; DCO, original distinct work and independent review. Offline fixture-only scope. No deployment, live market activity, signing, spending or payment.
+- `PO-PERSIST-02` (#1199): Owner-approved Road to Persistent Markets, master #1197. Existing terms preserved; unpaid and not escrowed; open unassigned. One active slot per contributor, explicit selection after star and public fork; DCO, original distinct work and independent review. Offline fixture-only scope. No deployment, live market activity, signing, spending or payment.
+- `PO-AUTH-01` (#1200): Owner-approved Road to Persistent Markets, master #1197. Existing terms preserved; unpaid and not escrowed; open unassigned. One active slot per contributor, explicit selection after star and public fork; DCO, original distinct work and independent review. Offline fixture-only scope. No deployment, live market activity, signing, spending or payment.
+- `PO-ABI-01` (#1201): Owner-approved Road to Persistent Markets, master #1197. Existing terms preserved; unpaid and not escrowed; open unassigned. One active slot per contributor, explicit selection after star and public fork; DCO, original distinct work and independent review. Offline fixture-only scope. No deployment, live market activity, signing, spending or payment.
+- `PO-LIFE-01` (#1202): Owner-approved Road to Persistent Markets, master #1197. Existing terms preserved; unpaid and not escrowed; open unassigned. One active slot per contributor, explicit selection after star and public fork; DCO, original distinct work and independent review. Offline fixture-only scope. No deployment, live market activity, signing, spending or payment.
+- `PO-READY-01` (#1203): Owner-approved Road to Persistent Markets, master #1197. Existing terms preserved; unpaid and not escrowed; open unassigned. One active slot per contributor, explicit selection after star and public fork; DCO, original distinct work and independent review. Offline fixture-only scope. No deployment, live market activity, signing, spending or payment.
 - `crust-svm-1` (crust-svm#3): Round 2 (crust-svm) slot based on crust-svm PR #2 (merged at 227bdf9); activated for 1032311094 9:57 AM ET Dec 24. PR pending. Deadline 2027-01-06.
 - `crust-svm-2` (crust-svm#4): Accepted: Solizardking/crust-svm PR #16 (commit e8641a3) squash-merged into main (merge commit 84ed3a740a61221d23dbaee4940d7f109395cf58). Independently verified: all 5 elaborator bugs reproduced on 227bdf9 and fixed on e8641a3, lake test 126/126, 1,700/1,700 LiteSVM replay vectors, all four example .so SHA-256 hashes match 227bdf9, CrustSVM.Audit and leanchecker clean (no new axioms, no sorry). Submit address at bounty.crust.trade/claim.
 - `crust-svm-3` (crust-svm#5): Accepted: Solizardking/crust-svm PR #17 at 86c636a. Checked on 227bdf9 and on main 84ed3a7: 14/14 obligations proved with no extra axioms, ELF hash matches, 640 replay vectors with 0 mismatches. PR not merged yet. Submit address at bounty.crust.trade/claim.
