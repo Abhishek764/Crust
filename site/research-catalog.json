@@ -2134,13 +2134,15 @@
       "title": "Market session and asset classification glossary"
     },
     {
-      "contributor": null,
+      "contributor": "Jarvis-184",
       "issue_url": "https://github.com/Solizardking/Crust/issues/1128",
-      "references": [],
+      "references": [
+        "https://github.com/Solizardking/Crust/issues/1128#issuecomment-8204187054"
+      ],
       "reward_sol": 0.25,
       "slot_id": "PO-GP-03",
-      "stage": "open_for_activation",
-      "status": "open",
+      "stage": "activated_pr_pending",
+      "status": "active",
       "title": "Catalog snapshot provenance manifest"
     },
     {
@@ -2982,5 +2984,5 @@
       "title": "Round 2: close one core PR #2 limit (optimizer speedup, u128, or duplicate accounts)"
     }
   ],
-  "snapshot": "2026-12-29T22:51:00Z"
+  "snapshot": "2026-12-30T00:05:02Z"
 }

@@ -1,6 +1,6 @@
 {
   "schema": "crust/contributor-directory/v1",
-  "snapshot": "2026-12-29T22:51:00Z",
+  "snapshot": "2026-12-30T00:05:02Z",
   "contributors": [
     {
       "github": "0sumTX",
@@ -1281,6 +1281,16 @@
             "https://github.com/Solizardking/Crust/pull/1156",
             "https://github.com/Solizardking/Crust/pull/1156#issuecomment-8195193851",
             "https://github.com/Solizardking/Crust/issues/1113#issuecomment-8194201608"
+          ]
+        },
+        {
+          "slot_id": "PO-GP-03",
+          "title": "Catalog snapshot provenance manifest",
+          "issue": "https://github.com/Solizardking/Crust/issues/1128",
+          "status": "active",
+          "reward_sol": 0.25,
+          "references": [
+            "https://github.com/Solizardking/Crust/issues/1128#issuecomment-8204187054"
           ]
         }
       ],
