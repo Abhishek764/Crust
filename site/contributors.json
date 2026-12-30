@@ -1,6 +1,6 @@
 {
   "schema": "crust/contributor-directory/v1",
-  "snapshot": "2026-12-30T00:57:34Z",
+  "snapshot": "2026-12-30T01:37:53Z",
   "contributors": [
     {
       "github": "0sumTX",
@@ -358,6 +358,22 @@
           "reward_sol": 0.25,
           "references": [
             "https://github.com/Solizardking/Crust/issues/764#issuecomment-8099863454"
+          ]
+        }
+      ],
+      "community_entries": []
+    },
+    {
+      "github": "beeholde",
+      "bounties": [
+        {
+          "slot_id": "PO-ABI-01",
+          "title": "Exact wrapper account and price-scaling review",
+          "issue": "https://github.com/Solizardking/Crust/issues/1201",
+          "status": "active",
+          "reward_sol": 0.25,
+          "references": [
+            "https://github.com/Solizardking/Crust/issues/1201#issuecomment-8206319170"
           ]
         }
       ],
@@ -722,6 +738,16 @@
             "https://github.com/Solizardking/Crust/pull/1190",
             "https://github.com/Solizardking/Crust/pull/1190#issuecomment-8204342870",
             "https://github.com/Solizardking/Crust/issues/1125#issuecomment-8202481543"
+          ]
+        },
+        {
+          "slot_id": "PO-AUTH-01",
+          "title": "Authenticated receiver provenance review",
+          "issue": "https://github.com/Solizardking/Crust/issues/1200",
+          "status": "active",
+          "reward_sol": 0.25,
+          "references": [
+            "https://github.com/Solizardking/Crust/issues/1200#issuecomment-8206318896"
           ]
         }
       ],

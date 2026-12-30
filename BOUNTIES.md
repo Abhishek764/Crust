@@ -18,8 +18,8 @@ Last GitHub sync: 2026-12-26T04:45:27Z
 | Metric | Slots | Amount |
 | --- | ---: | ---: |
 | **Total pool** | 208 | **52.00 SOL** |
-| Available to earn (open, unclaimed) | 13 | 3.25 SOL |
-| Claimed / active (in progress or awaiting review) | 54 | 13.50 SOL |
+| Available to earn (open, unclaimed) | 11 | 2.75 SOL |
+| Claimed / active (in progress or awaiting review) | 56 | 14.00 SOL |
 | Accepted, awaiting payout | 141 | 35.25 SOL |
 | Paid out | 0 | 0.00 SOL |
 
@@ -224,6 +224,8 @@ Every slot pays **0.25 SOL or the USDC equivalent** on Solana mainnet-beta. 52.0
 | `PO-GP-05` | [#1130](https://github.com/Solizardking/Crust/issues/1130) | Provider documentation review crosswalk | [@aried-muse](https://github.com/aried-muse) | 0.25 SOL (or USDC equivalent) | 🟡 Active<br><sub>activated · PR pending</sub> | — |
 | `IMP-GP-03` | [#1133](https://github.com/Solizardking/Crust/issues/1133) | Localization and glossary | [@imansetiadi27](https://github.com/imansetiadi27) | 0.25 SOL (or USDC equivalent) | 🟡 Active<br><sub>activated · PR pending</sub> | — |
 | `PO-EVID-02` | [#1146](https://github.com/Solizardking/Crust/issues/1146) | HIGH PRIORITY: independent M14 cross-platform evidence qualification | [@jefrinmsa](https://github.com/jefrinmsa) | 0.25 SOL (or USDC equivalent) | 🟡 Active<br><sub>activated · PR pending</sub> | — |
+| `PO-AUTH-01` | [#1200](https://github.com/Solizardking/Crust/issues/1200) | Authenticated receiver provenance review | [@creasylol](https://github.com/creasylol) | 0.25 SOL (or USDC equivalent) | 🟡 Active<br><sub>activated · PR pending</sub> | — |
+| `PO-ABI-01` | [#1201](https://github.com/Solizardking/Crust/issues/1201) | Exact wrapper account and price-scaling review | [@beeholde](https://github.com/beeholde) | 0.25 SOL (or USDC equivalent) | 🟡 Active<br><sub>activated · PR pending</sub> | — |
 | `DOCS-ID-02` | [#992](https://github.com/Solizardking/Crust/issues/992) | Indonesian FIRST-PROGRAM translation | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
 | `IMP-09` | [#1019](https://github.com/Solizardking/Crust/issues/1019) | Independent pairs model and bot evidence review | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
 | `COMP-EVID-01` | [#1118](https://github.com/Solizardking/Crust/issues/1118) | Independent compiler-pin and receipt provenance review | — (unclaimed) | 0.25 SOL | 🟢 Open<br><sub>open for activation</sub> | — |
@@ -233,8 +235,6 @@ Every slot pays **0.25 SOL or the USDC equivalent** on Solana mainnet-beta. 52.0
 | `IMP-GP-02` | [#1132](https://github.com/Solizardking/Crust/issues/1132) | Evidence export format | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
 | `PO-PERSIST-01` | [#1198](https://github.com/Solizardking/Crust/issues/1198) | Localnet persistence and restart receipt format | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
 | `PO-PERSIST-02` | [#1199](https://github.com/Solizardking/Crust/issues/1199) | Independent persistent-state evidence review | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
-| `PO-AUTH-01` | [#1200](https://github.com/Solizardking/Crust/issues/1200) | Authenticated receiver provenance review | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
-| `PO-ABI-01` | [#1201](https://github.com/Solizardking/Crust/issues/1201) | Exact wrapper account and price-scaling review | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
 | `PO-LIFE-01` | [#1202](https://github.com/Solizardking/Crust/issues/1202) | Test-only local market lifecycle evidence checklist | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
 | `PO-READY-01` | [#1203](https://github.com/Solizardking/Crust/issues/1203) | Independent Devnet readiness dossier | — (unclaimed) | 0.25 SOL (or USDC equivalent) | 🟢 Open<br><sub>open for activation</sub> | — |
 
@@ -608,8 +608,8 @@ Linked PRs are pull requests that GitHub shows as cross-referenced from the issu
 - `PO-EVID-02` (#1146): Extremely important owner-approved research priority; 0.25 SOL equivalent unpaid and not escrowed. Open and unassigned; one active slot per contributor, star/public fork and individual activation required. No payment, deployment or live activity. Owner-approved sole activation after scope consent, verified public fork, star self-attested and zero active check. Wait for ledger merge before starting; no payout.
 - `PO-PERSIST-01` (#1198): Owner-approved Road to Persistent Markets, master #1197. Existing terms preserved; unpaid and not escrowed; open unassigned. One active slot per contributor, explicit selection after star and public fork; DCO, original distinct work and independent review. Offline fixture-only scope. No deployment, live market activity, signing, spending or payment.
 - `PO-PERSIST-02` (#1199): Owner-approved Road to Persistent Markets, master #1197. Existing terms preserved; unpaid and not escrowed; open unassigned. One active slot per contributor, explicit selection after star and public fork; DCO, original distinct work and independent review. Offline fixture-only scope. No deployment, live market activity, signing, spending or payment.
-- `PO-AUTH-01` (#1200): Owner-approved Road to Persistent Markets, master #1197. Existing terms preserved; unpaid and not escrowed; open unassigned. One active slot per contributor, explicit selection after star and public fork; DCO, original distinct work and independent review. Offline fixture-only scope. No deployment, live market activity, signing, spending or payment.
-- `PO-ABI-01` (#1201): Owner-approved Road to Persistent Markets, master #1197. Existing terms preserved; unpaid and not escrowed; open unassigned. One active slot per contributor, explicit selection after star and public fork; DCO, original distinct work and independent review. Offline fixture-only scope. No deployment, live market activity, signing, spending or payment.
+- `PO-AUTH-01` (#1200): Owner-approved Road to Persistent Markets, master #1197. Existing terms preserved; unpaid and not escrowed; owner-approved selection; work begins only after activation ledger merges. One active slot per contributor, explicit selection after star and public fork; DCO, original distinct work and independent review. Offline fixture-only scope. No deployment, live market activity, signing, spending or payment.
+- `PO-ABI-01` (#1201): Owner-approved Road to Persistent Markets, master #1197. Existing terms preserved; unpaid and not escrowed; owner-approved selection; work begins only after activation ledger merges. One active slot per contributor, explicit selection after star and public fork; DCO, original distinct work and independent review. Offline fixture-only scope. No deployment, live market activity, signing, spending or payment.
 - `PO-LIFE-01` (#1202): Owner-approved Road to Persistent Markets, master #1197. Existing terms preserved; unpaid and not escrowed; open unassigned. One active slot per contributor, explicit selection after star and public fork; DCO, original distinct work and independent review. Offline fixture-only scope. No deployment, live market activity, signing, spending or payment.
 - `PO-READY-01` (#1203): Owner-approved Road to Persistent Markets, master #1197. Existing terms preserved; unpaid and not escrowed; open unassigned. One active slot per contributor, explicit selection after star and public fork; DCO, original distinct work and independent review. Offline fixture-only scope. No deployment, live market activity, signing, spending or payment.
 - `crust-svm-1` (crust-svm#3): Round 2 (crust-svm) slot based on crust-svm PR #2 (merged at 227bdf9); activated for 1032311094 9:57 AM ET Dec 24. PR pending. Deadline 2027-01-06.
