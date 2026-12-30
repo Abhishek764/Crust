@@ -1277,12 +1277,14 @@
       "contributor": "creasylol",
       "issue_url": "https://github.com/Solizardking/Crust/issues/1125",
       "references": [
+        "https://github.com/Solizardking/Crust/pull/1190",
+        "https://github.com/Solizardking/Crust/pull/1190#issuecomment-8204342870",
         "https://github.com/Solizardking/Crust/issues/1125#issuecomment-8202481543"
       ],
       "reward_sol": 0.25,
       "slot_id": "CV-GP-05",
-      "stage": "activated_pr_pending",
-      "status": "active",
+      "stage": "accepted_awaiting_address",
+      "status": "accepted",
       "title": "Reference version release-note crosswalk"
     },
     {
@@ -2984,5 +2986,5 @@
       "title": "Round 2: close one core PR #2 limit (optimizer speedup, u128, or duplicate accounts)"
     }
   ],
-  "snapshot": "2026-12-30T00:05:02Z"
+  "snapshot": "2026-12-30T00:12:46Z"
 }

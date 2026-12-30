@@ -5,7 +5,7 @@
   "payout_deadline": "2026-12-30",
   "payout_channel": "https://crust.trade/claim (automated claim form; no DMs)",
   "reward_note": "Each slot pays 0.25 SOL or the USDC equivalent on Solana mainnet-beta. Payout addresses are shared privately and never posted publicly.",
-  "updated_at": "2026-12-30T00:05:02Z",
+  "updated_at": "2026-12-30T00:12:46Z",
   "synced_at": "2026-12-26T04:45:27Z",
   "issues": {
     "108": {
@@ -8939,21 +8939,23 @@
       "contributor": "creasylol",
       "contributor_id": 286756444,
       "contributor_x": null,
-      "status": "active",
-      "stage": "activated_pr_pending",
+      "status": "accepted",
+      "stage": "accepted_awaiting_address",
       "reward_sol": 0.25,
       "reward_usdc_equivalent": true,
       "reward_label": "0.25 SOL (or USDC equivalent)",
       "deadline": "2027-01-06",
       "activated_at": "2026-12-29T22:51:00Z",
-      "accepted_at": null,
+      "accepted_at": "2026-12-30T00:11:14Z",
       "tx_signature": null,
       "paid_at": null,
       "paid_asset": null,
       "paid_amount": null,
-      "note": "Owner-approved Wave A; master #1120. 0.25 SOL equivalent unpaid and not escrowed; open unassigned. One active slot per account; star/public fork and explicit individual activation required. Offline research only; no live market operation, deployment, signing or funds. Owner-approved selection after sole scope consent, zero canonical active slots and public fork verification; star self-attested. DCO, independent review and AI disclosure required. Wait for merged ledger before starting. No payout.",
+      "note": "Owner-approved Wave A; master #1120. 0.25 SOL equivalent unpaid and not escrowed; open unassigned. One active slot per account; star/public fork and explicit individual activation required. Offline research only; no live market operation, deployment, signing or funds. Owner-approved selection after sole scope consent, zero canonical active slots and public fork verification; star self-attested. DCO, independent review and AI disclosure required. Wait for merged ledger before starting. No payout. Owner-approved merged scoped documentary acceptance at exact head ec1120f28b858498105505772299d3f2959700d2; 6 package checksums and 6 upstream changelog hashes/lengths and 59 citations/38 anchors matched independently; fresh pinned base replay 9/9. Hosted CI unresolved. No runtime or consensus claim. Original reward and deadline unchanged, unpaid.",
       "claim_require_star_and_fork": true,
-      "activation_comment_url": "https://github.com/Solizardking/Crust/issues/1125#issuecomment-8202481543"
+      "activation_comment_url": "https://github.com/Solizardking/Crust/issues/1125#issuecomment-8202481543",
+      "pr_url": "https://github.com/Solizardking/Crust/pull/1190",
+      "acceptance_comment_url": "https://github.com/Solizardking/Crust/pull/1190#issuecomment-8204342870"
     },
     {
       "slot_id": "PO-GP-01",
