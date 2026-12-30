@@ -24,6 +24,8 @@ The CPI crate only packs bytes and metas. It does not sign, open RPC,
 or deploy. Variable-length arguments are rejected rather than guessed.
 The TypeScript encoder throws when an integer does not fit its declared
 type.
+In TypeScript, an account inside a nested group is named by its path, so
+`vault` in `pool` is `poolVault`.
 Existing files are kept unless `--force` is set.
 
 The Schedule B fixture uses the same path after

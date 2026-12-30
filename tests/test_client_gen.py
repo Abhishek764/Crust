@@ -107,6 +107,21 @@ for (const type of ["u8", "i8", "u16", "i16", "u32", "i32", "u64", "i64"]) {
 """)
         self.assertEqual(out, [])
 
+    def test_nested_accounts_are_usable_identifiers(self):
+        idl = {"name": "nested", "instructions": [{
+            "name": "deposit",
+            "accounts": [
+                {"name": "owner", "isMut": False, "isSigner": True},
+                {"name": "pool", "accounts": [{"name": "vault", "isMut": True, "isSigner": False}]},
+            ],
+            "args": [],
+        }]}
+        out = self._run(idl, """import { depositInstruction } from "./client.ts";
+const ix = depositInstruction("prog", { owner: "o", poolVault: "v" });
+console.log(ix.accounts.map((a) => a.address).join(","));
+""")
+        self.assertEqual(out, ["o,v"])
+
 
 class CliClientGenTests(unittest.TestCase):
     def test_client_gen_cli(self):
